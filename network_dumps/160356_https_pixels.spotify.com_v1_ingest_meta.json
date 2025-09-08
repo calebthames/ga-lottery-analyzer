@@ -1,0 +1,8 @@
+{
+  "url": "https://pixels.spotify.com/v1/ingest",
+  "content_type": "application/json",
+  "status": 200,
+  "timestamp": "2025-09-07T16:03:56.998798",
+  "size": 52,
+  "filename": "160356_https_pixels.spotify.com_v1_ingest.json"
+}

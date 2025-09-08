@@ -1,0 +1,291 @@
+(function(f){var d=5;
+var e=1000*60*60*24*90;
+var a=+(new Date());
+var c=1000*60*60*24*365;
+portalGGA.models.Scratcherstiles=Backbone.Model.extend({url:interactive.variables.convenienceCloudApi+"/api/v1/instant-games/games",games:{},constructor:function b(g){Backbone.Model.apply(this,arguments)
+},gameFilters:{mainPageActiveGames:function(g){return this.activeGames(g).slice(0,d)
+},mainPageEndedGames:function(g){return this.endedGames(g).slice(0,d)
+},activeGames:function(g){return g.filter(function(h){return(h.launchDate<=a)&&(a<h.disableDate)
+}).sort(function(i,h){return i.launchDate-h.launchDate
+}).reverse()
+},endedGames:function(g){return g.filter(function(h){return h.disableDate<=a
+}).sort(function(i,h){return i.launchDate-h.launchDate
+}).reverse()
+},topPrizeGames:function(i){i=this.activeGames(i);
+var h;
+var g=[];
+i.forEach(function(j){h=j.prizeTiers.sort(function(l,k){return l.prizeAmount>k.prizeAmount
+})[j.prizeTiers.length-1];
+g.push({gameId:j.gameId,gameName:j.gameName,ticketPrice:portalGGA.utils.currencyFormatted(j.ticketPrice,true,true),prizeAmount:portalGGA.utils.currencyFormatted(h.prizeAmount,true,true),claimed:h.paidTickets,total:h.winningTickets})
+});
+return g.sort(function(k,j){if(k.gameName<j.gameName){return -1
+}if(k.gameName>j.gameName){return 1
+}return 0
+})
+}},getGames:function(){var i=f.Deferred();
+var h={};
+var g=arguments;
+this.fetchAllGames().then(function(j){_.each(g,function(k){if(!this.games[k]){this.games[k]=(typeof this.gameFilters[k]==="function")?this.gameFilters[k](j.games):j.games
+}h[k]=this.games[k]
+}.bind(this));
+i.resolve(h)
+}.bind(this)).fail(function(j){i.reject(j)
+}.bind(this));
+return i
+},getNewAndEndedGames:function(){return this.getGames("mainPageActiveGames","mainPageEndedGames")
+},getActiveGames:function(){return this.getGames("activeGames")
+},getEndedGames:function(){return this.getGames("endedGames")
+},getTopPrizeGames:function(){return this.getGames("topPrizeGames")
+},getSingleGame:function(k,i){var j=f.Deferred();
+var g={};
+var h;
+switch(i){case"ACTIVE":h="activeGames";
+break;
+case"ENDED":h="endedGames";
+break
+}this.fetchAllGames().then(function(l){g=l.games.filter(function(m){return parseInt(m.gameId,10)===parseInt(k,10)
+});
+if(h){g=this.gameFilters[h](g)
+}j.resolve(g[0])
+}.bind(this));
+return j
+},fetchAllGames:function(){var g=f.Deferred();
+if(this.allGames){g.resolve(this.allGames)
+}else{this.fetch({data:{size:1000}}).then(function(h){this.allGames=this.tmp_updateMissingData(h);
+g.resolve(this.allGames)
+}.bind(this)).fail(function(h){g.reject(h)
+}.bind(this))
+}return g
+},tmp_updateMissingData:function(g){g.games.forEach(function(h){var i=h.disableDate-(1000*60*60*24);
+if((i-e<=a)&&!(i<=a)){h.endingSoon=true;
+h.endingDate=portalGGA.utils.formattedLongDate(i,true)
+}});
+return g
+}})
+}(jQuery));
+(function(f){var c=21;
+var b=15;
+portalGGA.views.Scratcherstiles=Backbone.View.extend({gamesRendered:0,games:null,filteredGames:{},currentGameSet:null,scratchersToShow:null,featuredGames:[],modalAppanded:false,noResults:"",constructor:function e(g){console.info("Scratcherstiles::init");
+this.endedGameConfigArray=f.parseJSON(g.endedGameConfigArray);
+_.bindAll(this,"render","errorHandler");
+this.scratchersToShow=g.scratchersToShow;
+this.pdfPath=g.pdfPath;
+this.gameNameOverrideStr=f.parseJSON(g.gameNameOverrideStr);
+this.featuredGames=g.featuredGames?g.featuredGames.split(","):[];
+this.featuredGames=this.featuredGames.map(function(h){return h.trim()
+});
+Backbone.View.apply(this,arguments);
+this.render()
+},render:function(){console.info("Scratcherstiles::render");
+var g=this;
+switch(this.scratchersToShow){case"GAMES_PAGE":this.model.getActiveGames().then(function(i){this.$el.html(gamePageScratcherTilesTemplate({games:i,gameOverrideNames:g.gameNameOverrideStr}));
+this.initModalWindow()
+}.bind(this));
+break;
+case"ACTIVE":this.model.getActiveGames().then(function h(i){if(this.featuredGames&&this.featuredGames.length>0){i.featuredGames=i.activeGames.filter(function(j){return this.featuredGames.indexOf(j.gameId)>-1
+}.bind(this))
+}i.pageHeader="Active Games";
+i.gamesType="activeGames";
+this.noResults="Try different game number or try searching ended games.";
+this.renderTileView(i)
+}.bind(this),g.errorHandler);
+break;
+case"MAIN_PAGE":default:this.model.getNewAndEndedGames().then(function h(i){i.pageHeader="Scratchers";
+i.showSearch=true;
+i.isSearch=false;
+this.noResults="";
+if(i.mainPageActiveGames.length>0){i.newGamesTiles=g.prepareTileContent(i.mainPageActiveGames,5)
+}i.endedGamesTiles=g.prepareTileContent(g.endedGameConfigArray,5,"ended");
+i.gameOverrideNames=this.gameNameOverrideStr;
+g.$el.html(scratcherstilesTemplate(i));
+g.initSearch();
+g.initModalWindow()
+},g.errorHandler);
+break
+}},errorHandler:function a(j){var g=this;
+if(j&&j.responseText){var i=f.parseJSON(j.responseText);
+var h;
+if(i&&i.code){h=i.code
+}else{h="GENERAL_ERROR"
+}g.errorNotifier=new portalGGA.utils.ErrorNotifier(g.$el);
+g.errorNotifier.clear();
+g.errorNotifier.show(CQ.I18n.get(h),"alert-danger")
+}},renderTileView:function(g){g.showSearch=true;
+g.showFilters=true;
+g.gameOverrideNames=this.gameNameOverrideStr;
+this.$el.html(scratcherstilesTemplate(g));
+this.games=g[g.gamesType];
+this.$instantsGrid=this.$el.find("#instantsGrid");
+this.$instantsGrid.isotope({itemSelector:".catalog-item",percentPosition:true,masonry:{columnWidth:".grid-sizer"}});
+this.currentGameSet=this.games;
+this.renderTiles(c);
+f(".catalog-item").addClass("initial-tile");
+this.initSearch();
+this.initFeaturedCarousel();
+this.initLazyLoading();
+this.initFilters();
+this.initModalWindow()
+},initModalWindow:function(){this.$el.on("click",".catalog-item a",function(g){if(!this.modalAppended){f("body").append(modalTemplate());
+this.modalAppended=true
+}g.preventDefault();
+f("#scratchersModal").modal("show");
+this.renderModalWindow(g)
+}.bind(this))
+},getGameByGameID:function(h){var g=this.endedGameConfigArray.filter(function(i){return parseInt(i.gameId,10)===parseInt(h,10)
+});
+return g[0]
+},renderModalWindow:function(g){g.preventDefault();
+var j=f(g.target).closest("[data-game-id]").attr("data-game-id");
+var i=f(g.target).closest("[data-game-id]").attr("data-game-type");
+loading("#scratchersModalBody");
+if(i==="ended"){game=this.getGameByGameID(j);
+game.launchDate=new Date(game.launchDate).getTime();
+game.disableDate=new Date(game.disableDate).getTime();
+game.gametype=i;
+loading(f("#scratchersModalBody"),"hide");
+var h=this;
+this.getGameContentDetails(j).then(function k(l){game.gameContent=l["jcr:content"];
+game.gameOverrideNames=h.gameNameOverrideStr[j];
+f("#scratchersModalBody").html(modalBodyTemplate(game));
+f("#scratchersModalBody").addClass("fade in");
+f(".scratchers-links a").on("click",h.renderModalWindow.bind(h))
+})
+}else{this.model.getSingleGame(j).then(function(m){loading(f("#scratchersModalBody"),"hide");
+var l=this;
+this.getGameContentDetails(j).then(function n(o){m.gameContent=o["jcr:content"];
+m.gameOverrideNames=l.gameNameOverrideStr[j];
+f("#scratchersModalBody").html(modalBodyTemplate(m));
+f("#scratchersModalBody").addClass("fade in");
+f(".scratchers-links a").on("click",l.renderModalWindow.bind(l))
+})
+}.bind(this))
+}},getGameContentDetails:function d(g){var h=f.Deferred();
+f.ajax({url:"/en-us/games/scratchers/"+g+".infinity.json",type:"GET",success:function(i){h.resolve(i)
+},error:function(i){h.reject(i)
+}});
+return h
+},showPreloadedThumbnail:function(g){var h=f(g.target);
+var i=h.attr("src");
+f("div[data-game-id="+h.attr("gameid")+"]").find("img").attr("src",i)
+},preloadImage:function(g){f("<img></img>").attr("gameid",g).one("load",this.showPreloadedThumbnail).attr("src","/content/dam/portal/images/scratchers-games/"+g+"/thumb.png")
+},prepareTileContent:function(k,j,i){var h=this;
+var g="";
+k.slice(this.gamesRendered,this.gamesRendered+j).forEach(function(l){this.preloadImage(l.gameId);
+g+=singleTileTemplate({game:l,gametype:i,gameOverrideNames:h.gameNameOverrideStr})
+}.bind(this));
+return g
+},renderTiles:function(h){var g=this.prepareTileContent(this.currentGameSet,h);
+this.gamesRendered+=h;
+this.$instantsGrid.isotope("insert",f(g));
+this.$instantsGrid.find("img").one("load",function(){this.$instantsGrid.isotope()
+}.bind(this))
+},initSearch:function(){var g=f('[data-pd="inPageSearch"]').parents("form").find("input");
+var h=this;
+g.attr("data-last-value","");
+g.on("keyup",function(){var j=g.val();
+var i=parseInt(j,10);
+if(isNaN(i)&&j.length>0){g.val(g.attr("data-last-value"))
+}else{if(j.length>0){g.val(i);
+g.attr("data-last-value",i)
+}else{g.val("");
+g.attr("data-last-value","")
+}}});
+f('[data-pd="inPageSearch"]').on("click",function(){var j=portalGGA.utils.getIEVersion();
+var i=f(this).parents("form");
+i.toggleClass("active");
+if(i.hasClass("active")&&(j>11||j===0)){setTimeout(function(){g.focus()
+},300)
+}});
+f('[data-pd="inPageSearch"]').parents("form").on("submit",function(i){i.preventDefault();
+var j=g.val();
+if(j){f("#noResults").find(".close").click();
+if(h.scratchersToShow==="MAIN_PAGE"){h.model.getSingleGame(j).then(function(l){h.noResults="Try different game number.";
+var m="active";
+if(l==undefined){l=h.getGameByGameID(j);
+m="ended"
+}if(l){var k={newGamesTiles:h.prepareTileContent([l],1,m)};
+k.pageHeader="Search Results";
+k.isSearch=true;
+k.showSearch=true;
+h.$el.html(scratcherstilesTemplate(k));
+h.initSearch()
+}else{f("form.inpage-search").after(noResultTemplate({noResults:h.noResults}));
+f("#noResults").removeClass("out").addClass("in")
+}})
+}else{h.model.getSingleGame(j,h.scratchersToShow).then(function(k){if(k){h.currentGameSet=[k];
+if(f("[data-game-id="+k.gameId+"]").not("a").length===0){h.gamesRendered=0;
+h.renderTiles(1)
+}h.$instantsGrid.isotope({filter:"[data-game-id="+k.gameId+"]"});
+f(".filter-group").animate({opacity:0},200,function(){f(".filter-group").hide()
+})
+}else{f("form.inpage-search").after(noResultTemplate({noResults:h.noResults}));
+f("#noResults").removeClass("out").addClass("in")
+}})
+}}else{if(h.scratchersToShow!=="MAIN_PAGE"){f(".catalog-item:not(.initial-tile)").remove();
+f(".filters .filtered").removeClass("filtered");
+f(".filters [data-all]").addClass("filtered");
+h.currentGameSet=h.games;
+h.$instantsGrid.isotope({filter:"*"});
+f(".filter-group").show();
+f(".filter-group").animate({opacity:1},200)
+}}})
+},initFeaturedCarousel:function(){console.info("Scratcherstiles::initFeaturedCarousel");
+var g=f("#featured-games-carousel");
+g.slick({centerPadding:0,autoplay:true,slidesToShow:1,slidesToScroll:1,dots:true,arrows:true,lazyLoad:"ondemand",autoplaySpeed:3000,prevArrow:"<div class='carousel-prev'><span class='pd-icon pd-icon-arrow-left'></span></div>",nextArrow:"<div class='carousel-next'><span class='pd-icon pd-icon-arrow-right'></span></div>"})
+},initLazyLoading:function(){var g=false;
+f(window).scroll(function(){if(f(window).scrollTop()+f(window).height()+f("footer").height()>f(document).height()&&g===false){if(this.gamesRendered<this.currentGameSet.length){this.$instantsGrid.addClass("loading");
+g=true;
+this.renderTiles(b);
+setTimeout(function(){this.$instantsGrid.removeClass("loading");
+g=false
+}.bind(this),2000)
+}}}.bind(this))
+},initFilters:function(){var h=this;
+var g=f(".filters").children();
+f.each(g,function(j,k){k=f(k);
+k.click(function(i){i.preventDefault();
+var m="";
+f(".filters .filtered").removeClass("filtered");
+k.addClass("filtered");
+var l=k.attr("data-price");
+if(l){if(!h.filteredGames["price-"+l]){h.filteredGames["price-"+l]=h.filterGames({type:"price",value:parseInt(l,10)})
+}m="[data-price="+l+"]";
+h.gamesRendered=f(".catalog-item"+m).length;
+h.currentGameSet=h.filteredGames["price-"+l];
+h.renderTiles(Math.max(b-h.gamesRendered,0))
+}else{if(k.attr("data-ending-soon-filter")){if(!h.filteredGames["ending-soon"]){h.filteredGames["ending-soon"]=h.filterGames({type:"ending-soon"})
+}m="[data-is-ending-soon=true]";
+h.gamesRendered=f(".catalog-item"+m).length;
+h.currentGameSet=h.filteredGames["ending-soon"];
+h.renderTiles(Math.max(b-h.gamesRendered,0))
+}else{if(k.attr("data-all")){m="*";
+f(".catalog-item:not(.initial-tile)").remove();
+h.currentGameSet=h.games
+}}}h.$instantsGrid.isotope({filter:m})
+})
+})
+},filterGames:function(g){switch(g.type){case"price":return this.games.filter(function(h){return h.ticketPrice===g.value
+});
+break;
+case"ending-soon":return this.games.filter(function(h){return h.endingSoon
+});
+break
+}},generateEndedGamesReport:function(){f("#scratchers-download-report").attr("disabled","disabled");
+setTimeout(function(){f("#scratchers-download-report").removeAttr("disabled")
+},10*1000);
+var i={pageSize:"A4",footer:function(k,j){return{text:"Page "+k.toString()+" of "+j,style:"footer"}
+},content:[{text:"Ended scratchers games",style:"header"},{table:{widths:["20%","40%","40%"],headerRows:1,body:[[{text:"ID",style:"tableHeader"},{text:"Name",style:"tableHeader"},{text:"Last Date to Redeem",style:"tableHeader"}]]}}],styles:{header:{alignment:"center",bold:true,fontSize:14,marginBottom:14},tableCell:{fontSize:10},evenTableCell:{fillColor:"#EEEEEE"},centerAlign:{alignment:"center"},footer:{alignment:"right",margin:[0,0,35,0]},tableHeader:{bold:true,fontSize:12,color:"black",fillColor:"#BBBBBB",alignment:"center"}}};
+var h=[];
+var g;
+this.model.getEndedGames().then(function(j){j.endedGames.sort(function(l,k){return k.endDistributionDate-l.endDistributionDate
+});
+j.endedGames.forEach(function(k,l){g=[{text:k.gameId,style:["tableCell","centerAlign"]},{text:k.gameName,style:["tableCell"]},{text:new Date(k.disableDate).toDateString(),style:["tableCell","centerAlign"]}];
+if(l%2===0){g.forEach(function(m){m.style.push("evenTableCell")
+})
+}h.push(g)
+});
+i.content[1].table.body=i.content[1].table.body.concat(h)
+});
+pdfMake.createPdf(i).download("GA_Ended_Scratchers.PDF")
+}})
+}(jQuery));

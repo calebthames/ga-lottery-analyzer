@@ -1,0 +1,80 @@
+(function(d,e,g){portalGGA.views.scGameTiles=Backbone.View.extend({events:{"click a#aloadscGame":"secondChanceGame"},constructor:function c(i){Backbone.View.apply(this,arguments);
+var h=this;
+if(i.scGameTileObj!=undefined){this.scGameTileObj=$.parseJSON(i.scGameTileObj)
+}this.columnsControl=i.columnsControl;
+this.pageName=i.pageName;
+this.aspect=i.aspect;
+this.textSize=i.textSize;
+this.checksumURL=i.checksumURL;
+this.isUATMode=i.isUATMode;
+if(i.viewName&&i.viewName.toLowerCase()=="games"){var h=this;
+portalGGA.utils.session.willBeReady.then(function(j){h.$el.find("#scGamesInGamePage").html(scGameTilesGamePageTemplate({games:h.scGameTileObj,pageName:h.pageName,isUATMode:h.isUATMode,isAuthenticated:j.isAuthenticated()})).addClass(h.columnsControl).addClass(h.textSize)
+})
+}else{this.renderSCGameTiles()
+}this.hashPerameter=location.hash.split("#")[1];
+if(this.hashPerameter!=undefined){$("div .green  a").each(function(){if(($(this).attr("data-gameId"))==location.hash.split("#")[1]){var k=$(this).attr("data-url");
+var j=$(this).attr("data-gameid");
+h.submitSCGame(j,k)
+}})
+}},renderSCGameTiles:function f(){var h=this;
+portalGGA.utils.session.willBeReady.then(function(j){h.$el.find(".big-links").html(scGameTilesTemplate({games:h.scGameTileObj,pageName:h.pageName,isUATMode:h.isUATMode,isAuthenticated:j.isAuthenticated()})).addClass(h.columnsControl).addClass(h.textSize);
+function i(){if(h.aspect=="big-links"){var l=$('[data-role="big-links"]').find('li:not([class*="width-"]) a');
+var n=l.width();
+var o=$('[data-role="big-links"]').find("li a");
+$.each(o,function(){o.css("height",n*0.7)
+})
+}else{var p=$('[data-role="big-links-letterbox"]').find('li:not([class*="width-"]) a');
+var k=p.width();
+var m=$('[data-role="big-links-letterbox"]').find("li a");
+$.each(m,function(){if($(window).width()>900){m.css("height",k*0.4)
+}else{m.css("height",k*0.45)
+}})
+}}i();
+$(window).smartresize(function(){i()
+})
+});
+return this.$el
+},secondChanceGame:function b(j){j.preventDefault();
+var h=this;
+var l=$(j.currentTarget);
+var i=l.attr("data-gameId");
+var m=l.attr("data-url");
+if(g.isAuthenticated()){h.submitSCGame(i,m)
+}else{var k=window.open(m,"_blank");
+k.opener=null;
+k.focus()
+}},submitSCGame:function a(v,q){var w=this;
+var v=v;
+var q=q;
+var x="";
+var j="";
+var h="";
+var n="";
+var r="";
+var i="";
+var k="false";
+$.each(w.scGameTileObj,function(y,z){if(z.gameId==v){k=z.isTargetBlank[0]
+}});
+w.playerDetails=interactive.utils.common.localStorage.get("playerDetails");
+console.log(" self.playerDetails from scgametiles js file is ",w.playerDetails);
+if(w.playerDetails&&w.playerDetails!=undefined){var p=w.playerDetails.profile.playerHash;
+var t=w.playerDetails.personalInfo.firstName;
+var u=w.playerDetails.personalInfo.lastName;
+var o=w.playerDetails.personalInfo.emails.PERSONAL.address;
+if(w.playerDetails.personalInfo.addresses.MAILING!=undefined){if(w.playerDetails.personalInfo.addresses.MAILING.address1!=undefined){j=w.playerDetails.personalInfo.addresses.MAILING.address1
+}if(w.playerDetails.personalInfo.addresses.MAILING.address2!=undefined){h=w.playerDetails.personalInfo.addresses.MAILING.address2
+}if(w.playerDetails.personalInfo.addresses.MAILING.city!=undefined){n=w.playerDetails.personalInfo.addresses.MAILING.city
+}if(w.playerDetails.personalInfo.addresses.MAILING.state!=undefined){r=w.playerDetails.personalInfo.addresses.MAILING.state
+}if(w.playerDetails.personalInfo.addresses.MAILING.postalCode!=undefined){i=w.playerDetails.personalInfo.addresses.MAILING.postalCode
+}}var s=w.playerDetails.personalInfo.dateOfBirth;
+if(w.playerDetails.personalInfo.phones.HOME!=undefined){x=w.playerDetails.personalInfo.phones.HOME.number
+}var l=x.split(" ");
+if(l.length>1){x=l[1]
+}var m=portalGGA.utils.formatDateInUTCTimezone(s,"YYYY-MM-DD");
+$.ajax(w.checksumURL,{type:"POST",dataType:"json",data:"gameId="+v+"&playerID="+p+"&firstName="+t+"&lastName="+u+"&email="+o+"&address1="+j+"&address2="+h+"&city="+n+"&stateAbbr="+r+"&zip="+i+"&dob="+m+"&phoneNumber="+x,success:function(y){console.log("response ",y);
+if(y&&y!=undefined){w.$el.find("#scGameForm").html(scGameFormTemplate({scGameFormData:y,playerDetails:w.playerDetails,gameId:v,gameurl:q,isTarget:k,phoneNumber:x}));
+$("#"+v).submit()
+}},error:function(y,z){console.log("Error: "+z)
+}})
+}}})
+}(_,Q,portalGGA.utils.session));

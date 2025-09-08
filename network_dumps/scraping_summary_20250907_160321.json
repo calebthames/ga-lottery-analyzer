@@ -1,0 +1,2479 @@
+{
+  "session_id": "20250907_160321",
+  "total_responses": 309,
+  "timestamp": "2025-09-07T16:05:11.557904",
+  "responses": [
+    {
+      "url": "https://www.galottery.com/en-us/games/scratchers.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.058130",
+      "size": 285218,
+      "filename": "160324_https_www.galottery.com_en-us_games_scratchers.html.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/jcr:content.overrideJQueryValidateMessages.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.167215",
+      "size": 2884,
+      "filename": "160324_https_www.galottery.com_content_portal_en_games_scratchers_jcr_content.overrideJQueryValidateMessages.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.177860",
+      "size": 12538,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/lastwinningnumbers.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.196334",
+      "size": 15326,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_lastwinningnumbers.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/shared.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.198804",
+      "size": 24190,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_shared.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.200532",
+      "size": 3984,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery_granite.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.233387",
+      "size": 31000,
+      "filename": "160324_https_cdnjs.cloudflare.com_ajax_libs_font-awesome_4.7.0_css_font-awesome.min.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.273948",
+      "size": 100649,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/common/home.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.380529",
+      "size": 626142,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_common_home.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&Lato:300",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.386603",
+      "size": 23176,
+      "filename": "160324_https_fonts.googleapis.com_css_family_Open_Sans_300_400_600_700_Lato_300.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/ga-lottery.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.389021",
+      "size": 8135,
+      "filename": "160324_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_ga-lottery.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/interactive/clientlibs/interactive/ilottery/3rdparty/pdfmake.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.425457",
+      "size": 582865,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_interactive_clientlibs_interactive_ilottery_3rdparty_pdfmake.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.828822",
+      "size": 16,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/utils.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.830439",
+      "size": 9901,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_clientlibs_granite_utils.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.901236",
+      "size": 1267048,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/cq/i18n/dict.en.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.911926",
+      "size": 305286,
+      "filename": "160324_https_www.galottery.com_libs_cq_i18n_dict.en.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.913379",
+      "size": 0,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.915119",
+      "size": 4310,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/nav/sidenav.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.941999",
+      "size": 1594,
+      "filename": "160324_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_nav_sidenav.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/granite/csrf/token.json",
+      "content_type": "application/json;charset=iso-8859-1",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:24.987461",
+      "size": 2,
+      "filename": "160324_https_www.galottery.com_libs_granite_csrf_token.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/instantTickets/scratcherstiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.010754",
+      "size": 13671,
+      "filename": "160325_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_instantTickets_scratcherstiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/themes/default.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.181239",
+      "size": 795398,
+      "filename": "160325_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_themes_default.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers/diggi-banner-fullwidth.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.221531",
+      "size": 127469,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers_diggi-banner-fullwidth.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/fonts/icomoon/fonts/icomoon.ttf?l22sf6",
+      "content_type": "application/font-sfnt",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.293943",
+      "size": 27652,
+      "filename": "160325_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_fonts_icomoon_fonts_icomoon.ttf_l22sf6.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/jcr:content.getMessageDictionary.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.297775",
+      "size": 118984,
+      "filename": "160325_https_www.galottery.com_content_portal_en_games_scratchers_jcr_content.getMessageDictionary.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/fonts/glyphicons-halflings-regular.woff2",
+      "content_type": "",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.299819",
+      "size": 18028,
+      "filename": "160325_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_fonts_glyphicons-halflings-regular.woff2.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/services/portalmaintenance.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.368700",
+      "size": 2938,
+      "filename": "160325_https_www.galottery.com_content_portal_services_portalmaintenance.json.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js?onload=reCaptchaOnloadCallbackrecaptcha&render=explicit",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.511377",
+      "size": 1666,
+      "filename": "160325_https_www.google.com_recaptcha_api.js_onload_reCaptchaOnloadCallbackrecaptcha_render_explicit.json"
+    },
+    {
+      "url": "https://www.galottery.com/api/v1/instant-games/games?size=1000",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.549187",
+      "size": 316218,
+      "filename": "160325_https_www.galottery.com_api_v1_instant-games_games_size_1000.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NPX3Q5",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.638456",
+      "size": 423587,
+      "filename": "160325_https_www.googletagmanager.com_gtm.js_id_GTM-NPX3Q5.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/j.php?a=420328&u=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers.html&r=0.7357197739547205",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.734251",
+      "size": 4925,
+      "filename": "160325_https_dev.visualwebsiteoptimizer.com_j.php_a_420328_u_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers.html_r_0.7357197739547205.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers/ga-placeholder.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.918003",
+      "size": 5895,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers_ga-placeholder.png.json"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/opensans/v43/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+      "content_type": "font/woff2",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.924182",
+      "size": 48332,
+      "filename": "160325_https_fonts.gstatic.com_s_opensans_v43_memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1867/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.928319",
+      "size": 65332,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1867_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1860/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.930393",
+      "size": 65330,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1860_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1391/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.933406",
+      "size": 57514,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1391_thumb.png.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/v.gif?cd=0&a=420328&d=galottery.com&u=D3C2592DFD082813098EA553066B18209&h=b2745cc9c981de2c9e092f1740df0629&t=false",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.937980",
+      "size": 35,
+      "filename": "160325_https_dev.visualwebsiteoptimizer.com_v.gif_cd_0_a_420328_d_galottery.com_u_D3C2592DFD082813098EA553066B18209_h_b2745cc9c981de2c9e092f1740df0629_t_false.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1855/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.972603",
+      "size": 58196,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1855_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1413/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.976130",
+      "size": 48519,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1413_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1390/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.978131",
+      "size": 56622,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1390_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1389/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.980472",
+      "size": 57066,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1389_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1853/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:25.983082",
+      "size": 53457,
+      "filename": "160325_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1853_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1854/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:26.019142",
+      "size": 38747,
+      "filename": "160326_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1854_thumb.png.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-7B0FBQQRBF&cx=c&gtm=4e5931",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:26.042519",
+      "size": 445095,
+      "filename": "160326_https_www.googletagmanager.com_gtag_js_id_G-7B0FBQQRBF_cx_c_gtm_4e5931.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/static/service_worker/5940/sw_iframe.html?origin=https%3A%2F%2Fwww.galottery.com",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:26.110984",
+      "size": 3554,
+      "filename": "160326_https_www.googletagmanager.com_static_service_worker_5940_sw_iframe.html_origin_https_3A_2F_2Fwww.galottery.com.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1379/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:26.146928",
+      "size": 52693,
+      "filename": "160326_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1379_thumb.png.json"
+    },
+    {
+      "url": "https://gas-origin2.galottery.com/en-us/home.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:26.237606",
+      "size": 286385,
+      "filename": "160326_https_gas-origin2.galottery.com_en-us_home.html.json"
+    },
+    {
+      "url": "https://pixel.sitescout.com/up/40d4fa4db3fc8a39?cookieQ=1&cntr_url=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers.html",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:27.472219",
+      "size": 43,
+      "filename": "160327_https_pixel.sitescout.com_up_40d4fa4db3fc8a39_cookieQ_1_cntr_url_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers.html.json"
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:27.793103",
+      "size": 2228,
+      "filename": "160327_https_www.gstatic.com_recaptcha_api2_logo_48.png.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=Lu6n5xwy2ghvnPNo3IxkhcCb",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:28.003296",
+      "size": 102,
+      "filename": "160328_https_www.google.com_recaptcha_api2_webworker.js_hl_en_v_Lu6n5xwy2ghvnPNo3IxkhcCb.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/config/6be668a37f2a44aca856287f57b9cb3b",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:28.155231",
+      "size": 69,
+      "filename": "160328_https_pixels.spotify.com_v1_config_6be668a37f2a44aca856287f57b9cb3b.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/ingest",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:28.220529",
+      "size": 52,
+      "filename": "160328_https_pixels.spotify.com_v1_ingest.json"
+    },
+    {
+      "url": "https://tr.snapchat.com/config/com/0609256e-0c5b-4722-bc82-a4ed06e9fd72.json?v=3.47.13-2508192326",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:28.293369",
+      "size": 111,
+      "filename": "160328_https_tr.snapchat.com_config_com_0609256e-0c5b-4722-bc82-a4ed06e9fd72.json_v_3.47.13-2508192326.json"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBBc4.woff2",
+      "content_type": "font/woff2",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:28.567219",
+      "size": 15552,
+      "filename": "160328_https_fonts.gstatic.com_s_roboto_v18_KFOlCnqEu92Fr1MmEU9fBBc4.woff2.json"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu4mxK.woff2",
+      "content_type": "font/woff2",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:28.571170",
+      "size": 15344,
+      "filename": "160328_https_fonts.gstatic.com_s_roboto_v18_KFOmCnqEu92Fr1Mu4mxK.woff2.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/reload?k=6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh",
+      "content_type": "application/json; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:28.882381",
+      "size": 42182,
+      "filename": "160328_https_www.google.com_recaptcha_api2_reload_k_6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh.json"
+    },
+    {
+      "url": "https://match.adsrvr.org/track/cei?advertiser_id=vefqerr&cookie_sync=1&upv=3.0.0&upid=5qscsv9&paapi=1&ref=https%3a%2f%2fwww.galottery.com%2fen-us%2fgames%2fscratchers.html&redirect=1",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:30.553857",
+      "size": 1214,
+      "filename": "160330_https_match.adsrvr.org_track_cei_advertiser_id_vefqerr_cookie_sync_1_upv_3.0.0_upid_5qscsv9_paapi_1_ref_https_3a_2f_2fwww.galottery.com_2fen-us_2fgames_2fscratchers.html_redirect_1.json"
+    },
+    {
+      "url": "https://dpm.demdex.net/demconf.jpg?et:ibs%7cdata:dpid=82530&dpuuid=9769a883-cacf-4ea0-a215-71cc7c243f4c-68bde510-5553&gdpr=0&gdpr_consent=",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:30.994178",
+      "size": 42,
+      "filename": "160330_https_dpm.demdex.net_demconf.jpg_et_ibs_7cdata_dpid_82530_dpuuid_9769a883-cacf-4ea0-a215-71cc7c243f4c-68bde510-5553_gdpr_0_gdpr_consent_.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/realtimeconversion",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:31.580580",
+      "size": 36,
+      "filename": "160331_https_insight.adsrvr.org_track_realtimeconversion.json"
+    },
+    {
+      "url": "https://www.galottery.com/en-us/games/scratchers/1867.infinity.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:47.480385",
+      "size": 2282,
+      "filename": "160347_https_www.galottery.com_en-us_games_scratchers_1867.infinity.json.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers/scratchers-ticket-modal-bg.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:47.611770",
+      "size": 38428,
+      "filename": "160347_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers_scratchers-ticket-modal-bg.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1867/odds.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:47.692283",
+      "size": 18458,
+      "filename": "160347_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1867_odds.jpg.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1867/ticket.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:47.699056",
+      "size": 150276,
+      "filename": "160347_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1867_ticket.png.json"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.074369",
+      "size": 31000,
+      "filename": "160356_https_cdnjs.cloudflare.com_ajax_libs_font-awesome_4.7.0_css_font-awesome.min.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/en-us/games/scratchers/scratchers-top-prizes-claimed.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.080076",
+      "size": 262661,
+      "filename": "160356_https_www.galottery.com_en-us_games_scratchers_scratchers-top-prizes-claimed.html.json"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&Lato:300",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.082013",
+      "size": 23176,
+      "filename": "160356_https_fonts.googleapis.com_css_family_Open_Sans_300_400_600_700_Lato_300.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.083288",
+      "size": 12538,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.085535",
+      "size": 100649,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/utils.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.087831",
+      "size": 9901,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_clientlibs_granite_utils.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.148740",
+      "size": 1267048,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/interactive/clientlibs/interactive/ilottery/3rdparty/pdfmake.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.158564",
+      "size": 582865,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_interactive_clientlibs_interactive_ilottery_3rdparty_pdfmake.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.161409",
+      "size": 3984,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery_granite.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.163022",
+      "size": 16,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/shared.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.165404",
+      "size": 24190,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_shared.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/common/home.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.174675",
+      "size": 626142,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_common_home.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js?onload=reCaptchaOnloadCallbackrecaptcha&render=explicit",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.178777",
+      "size": 1666,
+      "filename": "160356_https_www.google.com_recaptcha_api.js_onload_reCaptchaOnloadCallbackrecaptcha_render_explicit.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/lastwinningnumbers.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.180309",
+      "size": 15326,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_lastwinningnumbers.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.181508",
+      "size": 0,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.182731",
+      "size": 4310,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/nav/sidenav.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.184083",
+      "size": 1594,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_nav_sidenav.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/ga-lottery.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.185809",
+      "size": 8135,
+      "filename": "160356_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_ga-lottery.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/scratchers-top-prizes-claimed/jcr:content.overrideJQueryValidateMessages.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.224622",
+      "size": 2884,
+      "filename": "160356_https_www.galottery.com_content_portal_en_games_scratchers_scratchers-top-prizes-claimed_jcr_content.overrideJQueryValidateMessages.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/instantTickets/topprizesclaimed.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.228990",
+      "size": 6076,
+      "filename": "160356_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_instantTickets_topprizesclaimed.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/cq/i18n/dict.en.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.236031",
+      "size": 305286,
+      "filename": "160356_https_www.galottery.com_libs_cq_i18n_dict.en.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/themes/default.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.268814",
+      "size": 795398,
+      "filename": "160356_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_themes_default.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NPX3Q5",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.298345",
+      "size": 423587,
+      "filename": "160356_https_www.googletagmanager.com_gtm.js_id_GTM-NPX3Q5.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/spritesheet.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.357981",
+      "size": 626420,
+      "filename": "160356_https_www.galottery.com_content_dam_portal_images_spritesheet.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/footer/footer-map.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.360284",
+      "size": 44998,
+      "filename": "160356_https_www.galottery.com_content_dam_portal_images_footer_footer-map.jpg.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/j.php?a=420328&u=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers%2Fscratchers-top-prizes-claimed.html&r=0.20340537344419074",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.366122",
+      "size": 4958,
+      "filename": "160356_https_dev.visualwebsiteoptimizer.com_j.php_a_420328_u_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers_2Fscratchers-top-prizes-claimed.html_r_0.20340537344419074.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/granite/csrf/token.json",
+      "content_type": "application/json;charset=iso-8859-1",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.387367",
+      "size": 2,
+      "filename": "160356_https_www.galottery.com_libs_granite_csrf_token.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/scratchers-top-prizes-claimed/jcr:content.getMessageDictionary.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.390962",
+      "size": 118984,
+      "filename": "160356_https_www.galottery.com_content_portal_en_games_scratchers_scratchers-top-prizes-claimed_jcr_content.getMessageDictionary.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/services/portalmaintenance.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.427947",
+      "size": 2938,
+      "filename": "160356_https_www.galottery.com_content_portal_services_portalmaintenance.json.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/static/service_worker/5940/sw_iframe.html?origin=https%3A%2F%2Fwww.galottery.com",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.473531",
+      "size": 3554,
+      "filename": "160356_https_www.googletagmanager.com_static_service_worker_5940_sw_iframe.html_origin_https_3A_2F_2Fwww.galottery.com.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-7B0FBQQRBF&cx=c&gtm=4e5931",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.513873",
+      "size": 445095,
+      "filename": "160356_https_www.googletagmanager.com_gtag_js_id_G-7B0FBQQRBF_cx_c_gtm_4e5931.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/v.gif?cd=0&a=420328&d=galottery.com&u=D3C2592DFD082813098EA553066B18209&h=b2745cc9c981de2c9e092f1740df0629&t=false",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.592342",
+      "size": 35,
+      "filename": "160356_https_dev.visualwebsiteoptimizer.com_v.gif_cd_0_a_420328_d_galottery.com_u_D3C2592DFD082813098EA553066B18209_h_b2745cc9c981de2c9e092f1740df0629_t_false.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/config/6be668a37f2a44aca856287f57b9cb3b",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.948477",
+      "size": 69,
+      "filename": "160356_https_pixels.spotify.com_v1_config_6be668a37f2a44aca856287f57b9cb3b.json"
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.978337",
+      "size": 2228,
+      "filename": "160356_https_www.gstatic.com_recaptcha_api2_logo_48.png.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/ingest",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:56.998798",
+      "size": 52,
+      "filename": "160356_https_pixels.spotify.com_v1_ingest.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=Lu6n5xwy2ghvnPNo3IxkhcCb",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:57.096502",
+      "size": 102,
+      "filename": "160357_https_www.google.com_recaptcha_api2_webworker.js_hl_en_v_Lu6n5xwy2ghvnPNo3IxkhcCb.json"
+    },
+    {
+      "url": "https://gas-origin2.galottery.com/en-us/home.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:57.115938",
+      "size": 286385,
+      "filename": "160357_https_gas-origin2.galottery.com_en-us_home.html.json"
+    },
+    {
+      "url": "https://pixel.sitescout.com/up/40d4fa4db3fc8a39?cntr_url=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers%2Fscratchers-top-prizes-claimed.html",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:57.200822",
+      "size": 43,
+      "filename": "160357_https_pixel.sitescout.com_up_40d4fa4db3fc8a39_cntr_url_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers_2Fscratchers-top-prizes-claimed.html.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/cei?advertiser_id=vefqerr&cookie_sync=1&upv=3.0.0&upid=5qscsv9&paapi=1&ref=https://www.galottery.com/en-us/games/scratchers/scratchers-top-prizes-claimed.html",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:57.307935",
+      "size": 1243,
+      "filename": "160357_https_insight.adsrvr.org_track_cei_advertiser_id_vefqerr_cookie_sync_1_upv_3.0.0_upid_5qscsv9_paapi_1_ref_https_www.galottery.com_en-us_games_scratchers_scratchers-top-prizes-claimed.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/reload?k=6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh",
+      "content_type": "application/json; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:57.912945",
+      "size": 43987,
+      "filename": "160357_https_www.google.com_recaptcha_api2_reload_k_6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/realtimeconversion",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:03:59.262972",
+      "size": 36,
+      "filename": "160359_https_insight.adsrvr.org_track_realtimeconversion.json"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.093270",
+      "size": 31000,
+      "filename": "160412_https_cdnjs.cloudflare.com_ajax_libs_font-awesome_4.7.0_css_font-awesome.min.css.json"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&Lato:300",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.095409",
+      "size": 23176,
+      "filename": "160412_https_fonts.googleapis.com_css_family_Open_Sans_300_400_600_700_Lato_300.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.098812",
+      "size": 12538,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.107240",
+      "size": 100649,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/en-us/games/scratchers/active-games.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.124843",
+      "size": 282589,
+      "filename": "160412_https_www.galottery.com_en-us_games_scratchers_active-games.html.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/utils.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.128031",
+      "size": 9901,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_clientlibs_granite_utils.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.196342",
+      "size": 1267048,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/interactive/clientlibs/interactive/ilottery/3rdparty/pdfmake.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.210308",
+      "size": 582865,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_interactive_clientlibs_interactive_ilottery_3rdparty_pdfmake.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.212813",
+      "size": 3984,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery_granite.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.214472",
+      "size": 16,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/shared.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.215991",
+      "size": 24190,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_shared.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/common/home.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.229276",
+      "size": 626142,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_common_home.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js?onload=reCaptchaOnloadCallbackrecaptcha&render=explicit",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.231944",
+      "size": 1666,
+      "filename": "160412_https_www.google.com_recaptcha_api.js_onload_reCaptchaOnloadCallbackrecaptcha_render_explicit.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/lastwinningnumbers.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.234133",
+      "size": 15326,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_lastwinningnumbers.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.236700",
+      "size": 0,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.239878",
+      "size": 4310,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/nav/sidenav.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.243544",
+      "size": 1594,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_nav_sidenav.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/ga-lottery.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.246176",
+      "size": 8135,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_ga-lottery.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/instantTickets/scratcherstiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.248280",
+      "size": 13671,
+      "filename": "160412_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_instantTickets_scratcherstiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/active-games/jcr:content.overrideJQueryValidateMessages.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.279867",
+      "size": 2884,
+      "filename": "160412_https_www.galottery.com_content_portal_en_games_scratchers_active-games_jcr_content.overrideJQueryValidateMessages.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/cq/i18n/dict.en.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.284823",
+      "size": 305286,
+      "filename": "160412_https_www.galottery.com_libs_cq_i18n_dict.en.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/themes/default.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.375006",
+      "size": 795398,
+      "filename": "160412_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_themes_default.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NPX3Q5",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.424680",
+      "size": 423587,
+      "filename": "160412_https_www.googletagmanager.com_gtm.js_id_GTM-NPX3Q5.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/spritesheet.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.442361",
+      "size": 626420,
+      "filename": "160412_https_www.galottery.com_content_dam_portal_images_spritesheet.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/footer/footer-map.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.445067",
+      "size": 44998,
+      "filename": "160412_https_www.galottery.com_content_dam_portal_images_footer_footer-map.jpg.json"
+    },
+    {
+      "url": "https://www.galottery.com/api/v1/instant-games/games?size=1000",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.448904",
+      "size": 316218,
+      "filename": "160412_https_www.galottery.com_api_v1_instant-games_games_size_1000.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1867/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.460834",
+      "size": 65332,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1867_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1860/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.465034",
+      "size": 65330,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1860_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1855/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.467793",
+      "size": 58196,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1855_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1854/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.471683",
+      "size": 38747,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1854_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1853/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.477594",
+      "size": 53457,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1853_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers/ga-placeholder.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.479746",
+      "size": 5895,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers_ga-placeholder.png.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/static/service_worker/5940/sw_iframe.html?origin=https%3A%2F%2Fwww.galottery.com",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.531137",
+      "size": 3554,
+      "filename": "160412_https_www.googletagmanager.com_static_service_worker_5940_sw_iframe.html_origin_https_3A_2F_2Fwww.galottery.com.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/j.php?a=420328&u=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers%2Factive-games.html&r=0.9370684865653666",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.545138",
+      "size": 4940,
+      "filename": "160412_https_dev.visualwebsiteoptimizer.com_j.php_a_420328_u_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers_2Factive-games.html_r_0.9370684865653666.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-7B0FBQQRBF&cx=c&gtm=4e5931",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.585380",
+      "size": 445095,
+      "filename": "160412_https_www.googletagmanager.com_gtag_js_id_G-7B0FBQQRBF_cx_c_gtm_4e5931.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/hero/scratchers-prizes/2024/20250812-1440x332.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.660801",
+      "size": 56414,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_hero_scratchers-prizes_2024_20250812-1440x332.jpg.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/granite/csrf/token.json",
+      "content_type": "application/json;charset=iso-8859-1",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.664214",
+      "size": 2,
+      "filename": "160412_https_www.galottery.com_libs_granite_csrf_token.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/services/portalmaintenance.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.667488",
+      "size": 2938,
+      "filename": "160412_https_www.galottery.com_content_portal_services_portalmaintenance.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/active-games/jcr:content.getMessageDictionary.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.672228",
+      "size": 118984,
+      "filename": "160412_https_www.galottery.com_content_portal_en_games_scratchers_active-games_jcr_content.getMessageDictionary.json.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/v.gif?cd=0&a=420328&d=galottery.com&u=D3C2592DFD082813098EA553066B18209&h=b2745cc9c981de2c9e092f1740df0629&t=false",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.805315",
+      "size": 35,
+      "filename": "160412_https_dev.visualwebsiteoptimizer.com_v.gif_cd_0_a_420328_d_galottery.com_u_D3C2592DFD082813098EA553066B18209_h_b2745cc9c981de2c9e092f1740df0629_t_false.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1850/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.824364",
+      "size": 61368,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1850_thumb.png.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/config/6be668a37f2a44aca856287f57b9cb3b",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.877404",
+      "size": 69,
+      "filename": "160412_https_pixels.spotify.com_v1_config_6be668a37f2a44aca856287f57b9cb3b.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/ingest",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.884324",
+      "size": 52,
+      "filename": "160412_https_pixels.spotify.com_v1_ingest.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1848/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.905933",
+      "size": 58475,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1848_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1849/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:12.916833",
+      "size": 60315,
+      "filename": "160412_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1849_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1846/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.014997",
+      "size": 65803,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1846_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1847/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.017353",
+      "size": 62193,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1847_thumb.png.json"
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.028154",
+      "size": 2228,
+      "filename": "160413_https_www.gstatic.com_recaptcha_api2_logo_48.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1844/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.029672",
+      "size": 59641,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1844_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1839/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.033227",
+      "size": 59064,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1839_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1730/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.036220",
+      "size": 61254,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1730_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1586/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.039739",
+      "size": 54738,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1586_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1845/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.043192",
+      "size": 53582,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1845_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1715/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.046784",
+      "size": 46601,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1715_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1824/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.050035",
+      "size": 64226,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1824_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1838/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.052590",
+      "size": 65357,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1838_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1843/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.055076",
+      "size": 58045,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1843_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1841/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.057998",
+      "size": 44304,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1841_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1842/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.127504",
+      "size": 52628,
+      "filename": "160413_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1842_thumb.png.json"
+    },
+    {
+      "url": "https://gas-origin2.galottery.com/en-us/home.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.141254",
+      "size": 286385,
+      "filename": "160413_https_gas-origin2.galottery.com_en-us_home.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=Lu6n5xwy2ghvnPNo3IxkhcCb",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.144053",
+      "size": 102,
+      "filename": "160413_https_www.google.com_recaptcha_api2_webworker.js_hl_en_v_Lu6n5xwy2ghvnPNo3IxkhcCb.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/cei?advertiser_id=vefqerr&cookie_sync=1&upv=3.0.0&upid=5qscsv9&paapi=1&ref=https://www.galottery.com/en-us/games/scratchers/active-games.html",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.146229",
+      "size": 385,
+      "filename": "160413_https_insight.adsrvr.org_track_cei_advertiser_id_vefqerr_cookie_sync_1_upv_3.0.0_upid_5qscsv9_paapi_1_ref_https_www.galottery.com_en-us_games_scratchers_active-games.html.json"
+    },
+    {
+      "url": "https://pixel.sitescout.com/up/40d4fa4db3fc8a39?cntr_url=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers%2Factive-games.html",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.303373",
+      "size": 43,
+      "filename": "160413_https_pixel.sitescout.com_up_40d4fa4db3fc8a39_cntr_url_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers_2Factive-games.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/reload?k=6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh",
+      "content_type": "application/json; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:13.664222",
+      "size": 42847,
+      "filename": "160413_https_www.google.com_recaptcha_api2_reload_k_6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/realtimeconversion",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:14.042108",
+      "size": 36,
+      "filename": "160414_https_insight.adsrvr.org_track_realtimeconversion.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers/peach-loader.gif",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:23.779079",
+      "size": 5466,
+      "filename": "160423_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers_peach-loader.gif.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1836/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:23.799428",
+      "size": 63843,
+      "filename": "160423_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1836_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1837/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:23.801428",
+      "size": 59530,
+      "filename": "160423_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1837_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1840/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:23.870437",
+      "size": 54777,
+      "filename": "160423_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1840_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1790/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:23.890505",
+      "size": 47556,
+      "filename": "160423_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1790_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1791/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:23.923896",
+      "size": 49365,
+      "filename": "160423_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1791_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1835/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.043466",
+      "size": 70798,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1835_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1831/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.046909",
+      "size": 41117,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1831_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1826/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.051643",
+      "size": 62676,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1826_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1827/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.054680",
+      "size": 57734,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1827_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1823/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.056768",
+      "size": 48818,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1823_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1828/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.058637",
+      "size": 47208,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1828_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1829/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.060083",
+      "size": 41609,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1829_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1822/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.066499",
+      "size": 68408,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1822_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1830/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.106245",
+      "size": 55091,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1830_thumb.png.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/scratchers-games/1825/thumb.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:24.107789",
+      "size": 44433,
+      "filename": "160424_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_scratchers-games_1825_thumb.png.json"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.015430",
+      "size": 31000,
+      "filename": "160427_https_cdnjs.cloudflare.com_ajax_libs_font-awesome_4.7.0_css_font-awesome.min.css.json"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&Lato:300",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.019033",
+      "size": 23176,
+      "filename": "160427_https_fonts.googleapis.com_css_family_Open_Sans_300_400_600_700_Lato_300.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.020962",
+      "size": 12538,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/en-us/games/scratchers/scratchers-top-prizes-claimed.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.027077",
+      "size": 262661,
+      "filename": "160427_https_www.galottery.com_en-us_games_scratchers_scratchers-top-prizes-claimed.html.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.034801",
+      "size": 100649,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/utils.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.037125",
+      "size": 9901,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_clientlibs_granite_utils.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.085554",
+      "size": 1267048,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/interactive/clientlibs/interactive/ilottery/3rdparty/pdfmake.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.097110",
+      "size": 582865,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_interactive_clientlibs_interactive_ilottery_3rdparty_pdfmake.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.099309",
+      "size": 3984,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery_granite.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.101275",
+      "size": 16,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/shared.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.103030",
+      "size": 24190,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_shared.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/common/home.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.116187",
+      "size": 626142,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_common_home.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js?onload=reCaptchaOnloadCallbackrecaptcha&render=explicit",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.118956",
+      "size": 1666,
+      "filename": "160427_https_www.google.com_recaptcha_api.js_onload_reCaptchaOnloadCallbackrecaptcha_render_explicit.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/lastwinningnumbers.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.122489",
+      "size": 15326,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_lastwinningnumbers.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.126988",
+      "size": 0,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.131102",
+      "size": 4310,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/ga-lottery.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.133004",
+      "size": 8135,
+      "filename": "160427_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_ga-lottery.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/nav/sidenav.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.135157",
+      "size": 1594,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_nav_sidenav.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/scratchers-top-prizes-claimed/jcr:content.overrideJQueryValidateMessages.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.138210",
+      "size": 2884,
+      "filename": "160427_https_www.galottery.com_content_portal_en_games_scratchers_scratchers-top-prizes-claimed_jcr_content.overrideJQueryValidateMessages.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/cq/i18n/dict.en.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.144544",
+      "size": 305286,
+      "filename": "160427_https_www.galottery.com_libs_cq_i18n_dict.en.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/themes/default.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.167279",
+      "size": 795398,
+      "filename": "160427_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_themes_default.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/instantTickets/topprizesclaimed.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.183922",
+      "size": 6076,
+      "filename": "160427_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_instantTickets_topprizesclaimed.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NPX3Q5",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.193384",
+      "size": 423587,
+      "filename": "160427_https_www.googletagmanager.com_gtm.js_id_GTM-NPX3Q5.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/spritesheet.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.214535",
+      "size": 626420,
+      "filename": "160427_https_www.galottery.com_content_dam_portal_images_spritesheet.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/games/scratchers/scratchers-top-prizes-claimed/jcr:content.getMessageDictionary.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.217691",
+      "size": 118984,
+      "filename": "160427_https_www.galottery.com_content_portal_en_games_scratchers_scratchers-top-prizes-claimed_jcr_content.getMessageDictionary.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/footer/footer-map.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.221592",
+      "size": 44998,
+      "filename": "160427_https_www.galottery.com_content_dam_portal_images_footer_footer-map.jpg.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/j.php?a=420328&u=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers%2Fscratchers-top-prizes-claimed.html&r=0.5471976290992661",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.229541",
+      "size": 4957,
+      "filename": "160427_https_dev.visualwebsiteoptimizer.com_j.php_a_420328_u_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers_2Fscratchers-top-prizes-claimed.html_r_0.5471976290992661.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/static/service_worker/5940/sw_iframe.html?origin=https%3A%2F%2Fwww.galottery.com",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.299103",
+      "size": 3554,
+      "filename": "160427_https_www.googletagmanager.com_static_service_worker_5940_sw_iframe.html_origin_https_3A_2F_2Fwww.galottery.com.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/granite/csrf/token.json",
+      "content_type": "application/json;charset=iso-8859-1",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.301877",
+      "size": 2,
+      "filename": "160427_https_www.galottery.com_libs_granite_csrf_token.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/services/portalmaintenance.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.303286",
+      "size": 2938,
+      "filename": "160427_https_www.galottery.com_content_portal_services_portalmaintenance.json.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-7B0FBQQRBF&cx=c&gtm=4e5931",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.312301",
+      "size": 445095,
+      "filename": "160427_https_www.googletagmanager.com_gtag_js_id_G-7B0FBQQRBF_cx_c_gtm_4e5931.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/v.gif?cd=0&a=420328&d=galottery.com&u=D3C2592DFD082813098EA553066B18209&h=b2745cc9c981de2c9e092f1740df0629&t=false",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.376799",
+      "size": 35,
+      "filename": "160427_https_dev.visualwebsiteoptimizer.com_v.gif_cd_0_a_420328_d_galottery.com_u_D3C2592DFD082813098EA553066B18209_h_b2745cc9c981de2c9e092f1740df0629_t_false.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/config/6be668a37f2a44aca856287f57b9cb3b",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.429900",
+      "size": 69,
+      "filename": "160427_https_pixels.spotify.com_v1_config_6be668a37f2a44aca856287f57b9cb3b.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/ingest",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.470193",
+      "size": 52,
+      "filename": "160427_https_pixels.spotify.com_v1_ingest.json"
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.536479",
+      "size": 2228,
+      "filename": "160427_https_www.gstatic.com_recaptcha_api2_logo_48.png.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/cei?advertiser_id=vefqerr&cookie_sync=1&upv=3.0.0&upid=5qscsv9&paapi=1&ref=https://www.galottery.com/en-us/games/scratchers/scratchers-top-prizes-claimed.html",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.631886",
+      "size": 385,
+      "filename": "160427_https_insight.adsrvr.org_track_cei_advertiser_id_vefqerr_cookie_sync_1_upv_3.0.0_upid_5qscsv9_paapi_1_ref_https_www.galottery.com_en-us_games_scratchers_scratchers-top-prizes-claimed.html.json"
+    },
+    {
+      "url": "https://gas-origin2.galottery.com/en-us/home.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.651414",
+      "size": 286385,
+      "filename": "160427_https_gas-origin2.galottery.com_en-us_home.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=Lu6n5xwy2ghvnPNo3IxkhcCb",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:27.666826",
+      "size": 102,
+      "filename": "160427_https_www.google.com_recaptcha_api2_webworker.js_hl_en_v_Lu6n5xwy2ghvnPNo3IxkhcCb.json"
+    },
+    {
+      "url": "https://pixel.sitescout.com/up/40d4fa4db3fc8a39?cntr_url=https%3A%2F%2Fwww.galottery.com%2Fen-us%2Fgames%2Fscratchers%2Fscratchers-top-prizes-claimed.html",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:28.048318",
+      "size": 43,
+      "filename": "160428_https_pixel.sitescout.com_up_40d4fa4db3fc8a39_cntr_url_https_3A_2F_2Fwww.galottery.com_2Fen-us_2Fgames_2Fscratchers_2Fscratchers-top-prizes-claimed.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/reload?k=6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh",
+      "content_type": "application/json; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:28.240063",
+      "size": 42673,
+      "filename": "160428_https_www.google.com_recaptcha_api2_reload_k_6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/realtimeconversion",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:28.639489",
+      "size": 36,
+      "filename": "160428_https_insight.adsrvr.org_track_realtimeconversion.json"
+    },
+    {
+      "url": "https://www.galottery.com/en-us/404.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.432646",
+      "size": 232549,
+      "filename": "160442_https_www.galottery.com_en-us_404.html.json"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.434110",
+      "size": 31000,
+      "filename": "160442_https_cdnjs.cloudflare.com_ajax_libs_font-awesome_4.7.0_css_font-awesome.min.css.json"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&Lato:300",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.435638",
+      "size": 23176,
+      "filename": "160442_https_fonts.googleapis.com_css_family_Open_Sans_300_400_600_700_Lato_300.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.437070",
+      "size": 12538,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.441312",
+      "size": 100649,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/utils.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.445084",
+      "size": 9901,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_clientlibs_granite_utils.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.489224",
+      "size": 1267048,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/interactive/clientlibs/interactive/ilottery/3rdparty/pdfmake.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.498277",
+      "size": 582865,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_interactive_clientlibs_interactive_ilottery_3rdparty_pdfmake.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.499919",
+      "size": 3984,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery_granite.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.501292",
+      "size": 16,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/shared.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.502688",
+      "size": 24190,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_shared.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/common/home.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.513911",
+      "size": 626142,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_common_home.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js?onload=reCaptchaOnloadCallbackrecaptcha&render=explicit",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.515587",
+      "size": 1666,
+      "filename": "160442_https_www.google.com_recaptcha_api.js_onload_reCaptchaOnloadCallbackrecaptcha_render_explicit.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/lastwinningnumbers.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.517523",
+      "size": 15326,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_lastwinningnumbers.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/ga-lottery.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.519245",
+      "size": 8135,
+      "filename": "160442_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_ga-lottery.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.520319",
+      "size": 0,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.522088",
+      "size": 4310,
+      "filename": "160442_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/404/jcr:content.overrideJQueryValidateMessages.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.672568",
+      "size": 2884,
+      "filename": "160442_https_www.galottery.com_content_portal_en_404_jcr_content.overrideJQueryValidateMessages.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/cq/i18n/dict.en.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.686838",
+      "size": 305286,
+      "filename": "160442_https_www.galottery.com_libs_cq_i18n_dict.en.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/themes/default.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.725871",
+      "size": 795398,
+      "filename": "160442_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_themes_default.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NPX3Q5",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.750680",
+      "size": 423587,
+      "filename": "160442_https_www.googletagmanager.com_gtm.js_id_GTM-NPX3Q5.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/spritesheet.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.793500",
+      "size": 626420,
+      "filename": "160442_https_www.galottery.com_content_dam_portal_images_spritesheet.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/footer/footer-map.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.796378",
+      "size": 44998,
+      "filename": "160442_https_www.galottery.com_content_dam_portal_images_footer_footer-map.jpg.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/j.php?a=420328&u=https%3A%2F%2Fwww.galottery.com%2Fen-us%2F404.html&r=0.9510289833627589",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.805113",
+      "size": 4910,
+      "filename": "160442_https_dev.visualwebsiteoptimizer.com_j.php_a_420328_u_https_3A_2F_2Fwww.galottery.com_2Fen-us_2F404.html_r_0.9510289833627589.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/static/service_worker/5940/sw_iframe.html?origin=https%3A%2F%2Fwww.galottery.com",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.843778",
+      "size": 3554,
+      "filename": "160442_https_www.googletagmanager.com_static_service_worker_5940_sw_iframe.html_origin_https_3A_2F_2Fwww.galottery.com.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-7B0FBQQRBF&cx=c&gtm=4e5931",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.886757",
+      "size": 445095,
+      "filename": "160442_https_www.googletagmanager.com_gtag_js_id_G-7B0FBQQRBF_cx_c_gtm_4e5931.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/granite/csrf/token.json",
+      "content_type": "application/json;charset=iso-8859-1",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.901378",
+      "size": 2,
+      "filename": "160442_https_www.galottery.com_libs_granite_csrf_token.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/404/jcr:content.getMessageDictionary.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:42.935332",
+      "size": 118984,
+      "filename": "160442_https_www.galottery.com_content_portal_en_404_jcr_content.getMessageDictionary.json.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/v.gif?cd=0&a=420328&d=galottery.com&u=D3C2592DFD082813098EA553066B18209&h=b2745cc9c981de2c9e092f1740df0629&t=false",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.027757",
+      "size": 35,
+      "filename": "160443_https_dev.visualwebsiteoptimizer.com_v.gif_cd_0_a_420328_d_galottery.com_u_D3C2592DFD082813098EA553066B18209_h_b2745cc9c981de2c9e092f1740df0629_t_false.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/services/portalmaintenance.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.032708",
+      "size": 2938,
+      "filename": "160443_https_www.galottery.com_content_portal_services_portalmaintenance.json.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/big-links/winner.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.084119",
+      "size": 16016,
+      "filename": "160443_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_big-links_winner.jpg.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/big-links/brandsnew-games.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.091783",
+      "size": 19065,
+      "filename": "160443_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_big-links_brandsnew-games.jpg.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/config/6be668a37f2a44aca856287f57b9cb3b",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.100799",
+      "size": 69,
+      "filename": "160443_https_pixels.spotify.com_v1_config_6be668a37f2a44aca856287f57b9cb3b.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/ingest",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.126643",
+      "size": 52,
+      "filename": "160443_https_pixels.spotify.com_v1_ingest.json"
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.221049",
+      "size": 2228,
+      "filename": "160443_https_www.gstatic.com_recaptcha_api2_logo_48.png.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/cei?advertiser_id=vefqerr&cookie_sync=1&upv=3.0.0&upid=5qscsv9&paapi=1&ref=https://www.galottery.com/en-us/404.html",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.303277",
+      "size": 385,
+      "filename": "160443_https_insight.adsrvr.org_track_cei_advertiser_id_vefqerr_cookie_sync_1_upv_3.0.0_upid_5qscsv9_paapi_1_ref_https_www.galottery.com_en-us_404.html.json"
+    },
+    {
+      "url": "https://gas-origin2.galottery.com/en-us/home.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.356621",
+      "size": 286385,
+      "filename": "160443_https_gas-origin2.galottery.com_en-us_home.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=Lu6n5xwy2ghvnPNo3IxkhcCb",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.359591",
+      "size": 102,
+      "filename": "160443_https_www.google.com_recaptcha_api2_webworker.js_hl_en_v_Lu6n5xwy2ghvnPNo3IxkhcCb.json"
+    },
+    {
+      "url": "https://pixel.sitescout.com/up/40d4fa4db3fc8a39?cntr_url=https%3A%2F%2Fwww.galottery.com%2Fen-us%2F404.html",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:43.828873",
+      "size": 43,
+      "filename": "160443_https_pixel.sitescout.com_up_40d4fa4db3fc8a39_cntr_url_https_3A_2F_2Fwww.galottery.com_2Fen-us_2F404.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/reload?k=6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh",
+      "content_type": "application/json; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:44.059986",
+      "size": 42719,
+      "filename": "160444_https_www.google.com_recaptcha_api2_reload_k_6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/realtimeconversion",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:44.293099",
+      "size": 36,
+      "filename": "160444_https_insight.adsrvr.org_track_realtimeconversion.json"
+    },
+    {
+      "url": "https://ads.stickyadstv.com/user-registering?dataProviderId=721&userId=9769a883-cacf-4ea0-a215-71cc7c243f4c-68bde510-5553&gdpr=0&gdpr_consent=",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:44.728870",
+      "size": 43,
+      "filename": "160444_https_ads.stickyadstv.com_user-registering_dataProviderId_721_userId_9769a883-cacf-4ea0-a215-71cc7c243f4c-68bde510-5553_gdpr_0_gdpr_consent_.json"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.064233",
+      "size": 31000,
+      "filename": "160457_https_cdnjs.cloudflare.com_ajax_libs_font-awesome_4.7.0_css_font-awesome.min.css.json"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&Lato:300",
+      "content_type": "text/css; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.066366",
+      "size": 23176,
+      "filename": "160457_https_fonts.googleapis.com_css_family_Open_Sans_300_400_600_700_Lato_300.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/404/jcr:content.overrideJQueryValidateMessages.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.068794",
+      "size": 2884,
+      "filename": "160457_https_www.galottery.com_content_portal_en_404_jcr_content.overrideJQueryValidateMessages.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.072111",
+      "size": 12538,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.075815",
+      "size": 100649,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/utils.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.078622",
+      "size": 9901,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_clientlibs_granite_utils.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/3rdparty.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.131542",
+      "size": 1267048,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_3rdparty.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/interactive/clientlibs/interactive/ilottery/3rdparty/pdfmake.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.146571",
+      "size": 582865,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_interactive_clientlibs_interactive_ilottery_3rdparty_pdfmake.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/clientlibs/granite/jquery/granite.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.150019",
+      "size": 3984,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_clientlibs_granite_jquery_granite.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/jquery.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.151959",
+      "size": 16,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_jquery.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/foundation/clientlibs/shared.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.155520",
+      "size": 24190,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_foundation_clientlibs_shared.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/common/home.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.171779",
+      "size": 626142,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_common_home.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api.js?onload=reCaptchaOnloadCallbackrecaptcha&render=explicit",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.177354",
+      "size": 1666,
+      "filename": "160457_https_www.google.com_recaptcha_api.js_onload_reCaptchaOnloadCallbackrecaptcha_render_explicit.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/lastwinningnumbers.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.180138",
+      "size": 15326,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_lastwinningnumbers.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.182361",
+      "size": 0,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.galottery.com/etc.clientlibs/settings/wcm/designs/interactive/ilottery/games/secondchance/scGameTiles.min.20250616103528.js",
+      "content_type": "application/javascript",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.202815",
+      "size": 4310,
+      "filename": "160457_https_www.galottery.com_etc.clientlibs_settings_wcm_designs_interactive_ilottery_games_secondchance_scGameTiles.min.20250616103528.js.json"
+    },
+    {
+      "url": "https://www.galottery.com/en-us/404.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.215608",
+      "size": 232549,
+      "filename": "160457_https_www.galottery.com_en-us_404.html.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/ga-lottery.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.217111",
+      "size": 8135,
+      "filename": "160457_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_ga-lottery.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/cq/i18n/dict.en.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.220855",
+      "size": 305286,
+      "filename": "160457_https_www.galottery.com_libs_cq_i18n_dict.en.json.json"
+    },
+    {
+      "url": "https://www.galottery.com/apps/settings/wcm/designs/interactive/ilottery/common/home/themes/default.min.20250616103528.css",
+      "content_type": "text/css",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.250426",
+      "size": 795398,
+      "filename": "160457_https_www.galottery.com_apps_settings_wcm_designs_interactive_ilottery_common_home_themes_default.min.20250616103528.css.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NPX3Q5",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.286519",
+      "size": 423587,
+      "filename": "160457_https_www.googletagmanager.com_gtm.js_id_GTM-NPX3Q5.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/spritesheet.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.321156",
+      "size": 626420,
+      "filename": "160457_https_www.galottery.com_content_dam_portal_images_spritesheet.png.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/dam/portal/images/footer/footer-map.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.323742",
+      "size": 44998,
+      "filename": "160457_https_www.galottery.com_content_dam_portal_images_footer_footer-map.jpg.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/big-links/brandsnew-games.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.330229",
+      "size": 19065,
+      "filename": "160457_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_big-links_brandsnew-games.jpg.json"
+    },
+    {
+      "url": "https://d1gszp1bmamha.cloudfront.net/content/dam/portal/images/big-links/winner.jpg",
+      "content_type": "image/jpeg",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.333267",
+      "size": 16016,
+      "filename": "160457_https_d1gszp1bmamha.cloudfront.net_content_dam_portal_images_big-links_winner.jpg.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/en/404/jcr:content.getMessageDictionary.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.350973",
+      "size": 118984,
+      "filename": "160457_https_www.galottery.com_content_portal_en_404_jcr_content.getMessageDictionary.json.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/j.php?a=420328&u=https%3A%2F%2Fwww.galottery.com%2Fen-us%2F404.html&r=0.46169373125667124",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.352557",
+      "size": 4911,
+      "filename": "160457_https_dev.visualwebsiteoptimizer.com_j.php_a_420328_u_https_3A_2F_2Fwww.galottery.com_2Fen-us_2F404.html_r_0.46169373125667124.json"
+    },
+    {
+      "url": "https://www.galottery.com/libs/granite/csrf/token.json",
+      "content_type": "application/json;charset=iso-8859-1",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.354065",
+      "size": 2,
+      "filename": "160457_https_www.galottery.com_libs_granite_csrf_token.json.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-7B0FBQQRBF&cx=c&gtm=4e5931",
+      "content_type": "application/javascript; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.382046",
+      "size": 445095,
+      "filename": "160457_https_www.googletagmanager.com_gtag_js_id_G-7B0FBQQRBF_cx_c_gtm_4e5931.json"
+    },
+    {
+      "url": "https://www.galottery.com/content/portal/services/portalmaintenance.json",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.397406",
+      "size": 2938,
+      "filename": "160457_https_www.galottery.com_content_portal_services_portalmaintenance.json.json"
+    },
+    {
+      "url": "https://www.googletagmanager.com/static/service_worker/5940/sw_iframe.html?origin=https%3A%2F%2Fwww.galottery.com",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.405578",
+      "size": 3554,
+      "filename": "160457_https_www.googletagmanager.com_static_service_worker_5940_sw_iframe.html_origin_https_3A_2F_2Fwww.galottery.com.json"
+    },
+    {
+      "url": "https://dev.visualwebsiteoptimizer.com/v.gif?cd=0&a=420328&d=galottery.com&u=D3C2592DFD082813098EA553066B18209&h=b2745cc9c981de2c9e092f1740df0629&t=false",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.446303",
+      "size": 35,
+      "filename": "160457_https_dev.visualwebsiteoptimizer.com_v.gif_cd_0_a_420328_d_galottery.com_u_D3C2592DFD082813098EA553066B18209_h_b2745cc9c981de2c9e092f1740df0629_t_false.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/config/6be668a37f2a44aca856287f57b9cb3b",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.479190",
+      "size": 69,
+      "filename": "160457_https_pixels.spotify.com_v1_config_6be668a37f2a44aca856287f57b9cb3b.json"
+    },
+    {
+      "url": "https://pixels.spotify.com/v1/ingest",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.501722",
+      "size": 52,
+      "filename": "160457_https_pixels.spotify.com_v1_ingest.json"
+    },
+    {
+      "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+      "content_type": "image/png",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.601325",
+      "size": 2228,
+      "filename": "160457_https_www.gstatic.com_recaptcha_api2_logo_48.png.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/cei?advertiser_id=vefqerr&cookie_sync=1&upv=3.0.0&upid=5qscsv9&paapi=1&ref=https://www.galottery.com/en-us/404.html",
+      "content_type": "text/html",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.706705",
+      "size": 385,
+      "filename": "160457_https_insight.adsrvr.org_track_cei_advertiser_id_vefqerr_cookie_sync_1_upv_3.0.0_upid_5qscsv9_paapi_1_ref_https_www.galottery.com_en-us_404.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=Lu6n5xwy2ghvnPNo3IxkhcCb",
+      "content_type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.715260",
+      "size": 102,
+      "filename": "160457_https_www.google.com_recaptcha_api2_webworker.js_hl_en_v_Lu6n5xwy2ghvnPNo3IxkhcCb.json"
+    },
+    {
+      "url": "https://gas-origin2.galottery.com/en-us/home.html",
+      "content_type": "text/html; charset=UTF-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.776366",
+      "size": 286385,
+      "filename": "160457_https_gas-origin2.galottery.com_en-us_home.html.json"
+    },
+    {
+      "url": "https://pixel.sitescout.com/up/40d4fa4db3fc8a39?cntr_url=https%3A%2F%2Fwww.galottery.com%2Fen-us%2F404.html",
+      "content_type": "image/gif",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:57.967212",
+      "size": 43,
+      "filename": "160457_https_pixel.sitescout.com_up_40d4fa4db3fc8a39_cntr_url_https_3A_2F_2Fwww.galottery.com_2Fen-us_2F404.html.json"
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/reload?k=6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh",
+      "content_type": "application/json; charset=utf-8",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:58.296173",
+      "size": 44557,
+      "filename": "160458_https_www.google.com_recaptcha_api2_reload_k_6LeuktkZAAAAAFBy-wS3L-nevRcrJpK-vTI12-Qh.json"
+    },
+    {
+      "url": "https://insight.adsrvr.org/track/realtimeconversion",
+      "content_type": "application/json",
+      "status": 200,
+      "timestamp": "2025-09-07T16:04:58.702088",
+      "size": 36,
+      "filename": "160458_https_insight.adsrvr.org_track_realtimeconversion.json"
+    }
+  ]
+}

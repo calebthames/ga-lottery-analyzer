@@ -1,0 +1,37 @@
+(function(d,c){portalGGA.views.SideNav=Backbone.View.extend({constructor:function b(h){Backbone.View.apply(this,arguments);
+var g=this;
+this.bindEvents()
+},logout:function a(g){g&&g.preventDefault();
+return d.logout()
+},bindEvents:function f(){c("#logout-sidenav-menu-item-id").off("click",this.logout).on("click",this.logout)
+},createMobileMenu:function e(){var i=this;
+var l='<select data-pd="mobileNav" data-style="btn-default" data-width="100%"></select>';
+var h=c(".nav-sidebar--mobile");
+var g=window.location.pathname.split("/");
+var k=g[g.length-1];
+if(isBreakpoint()){if(c('[data-pd="mobileNav"]').length<1){h.html(l)
+}if(c('[data-pd="mobileNav"] option').length<1){var j="";
+var m=c('[data-pd="mobileNav"]');
+c('[data-pd="sideNav"] a').each(function(){var p=c(this);
+var r=p.attr("href");
+var u=p.attr("id")+"-mobile";
+var t=p.data("optgroup");
+var s=p.data("optgroupend");
+console.log(r+s);
+var n=p.attr("class");
+var q="";
+var o="";
+if(r&&r.endsWith(k)){q="selected"
+}if(t){j+=('<optgroup label="'+t+'" >')
+}if(n){var o="class="+n
+}j+=('<option id="'+u+'" data-rel="'+r+'" '+q+" "+o+'">'+p.html()+"</option>");
+if(s){j+=("</optgroup>")
+}});
+m.html(j);
+m.selectpicker({size:false,tickIcon:""})
+}c('[data-pd="mobileNav"]').on("change",m,function(){if(c(this).find("option:selected").attr("id")==="logout-sidenav-menu-item-id-mobile"){i.logout()
+}else{if(c(this).find("option:selected").attr("data-rel")&&c(this).find("option:selected").attr("data-rel")!=="#"){location.href=c(this).find("option:selected").attr("data-rel")
+}}})
+}return this.$el
+}})
+}(portalGGA.utils.session,jQuery));

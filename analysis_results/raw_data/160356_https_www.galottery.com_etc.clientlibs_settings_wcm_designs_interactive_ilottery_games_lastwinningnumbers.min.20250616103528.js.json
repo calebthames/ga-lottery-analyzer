@@ -1,0 +1,263 @@
+(function(a,i,c,d){portalGGA.views.LastWinningNumbers=Backbone.View.extend({events:null,games:null,carouselHolder:null,constructor:function b(l){console.info("lastWinningNumbers::init");
+var k=this;
+Backbone.View.apply(this,arguments);
+k.systemTimezone;
+this.options=l;
+this.draws=l.draws||new a();
+this.gameConfig=c.parseJSON(l.gameConfig);
+this.carouselHolder=c("#drawGameJackpotsCarousel");
+this.portalGameCodes=c.parseJSON(l.portalGameCodes);
+this.gameDrawCountArray=c.parseJSON(l.gameDrawCounts);
+this.esaGameNames=[];
+var m=this.gameConfig;
+i.each(this.portalGameCodes,function(o){var n=portalGGA.utils.getGameConfigByPortalGameName(o,m);
+k.esaGameNames.push(n.esaGameName)
+});
+i.bindAll(this,"loadData","renderError");
+this.componentType=String(l.componentType).toUpperCase();
+switch(String(l.componentType).toUpperCase()){case"PANEL":this.fetchData().then(function(n){this.renderPanel(n)
+}.bind(this));
+break;
+case"CAROUSEL":this.tabElement=c("#viewLatestResultsPanel");
+if(this.tabElement.length){this.bindEvents()
+}break
+}},bindEvents:function(){console.info("LastWinningNumbers::bindEvents");
+this.tabElement.on("hidden.bs.collapse",this.carousel.hide.bind(this));
+this.tabElement.on("show.bs.collapse",this.carousel.show.bind(this));
+this.tabElement.on("shown.bs.collapse",this.carousel.shown.bind(this))
+},renderError:function(n){console.info("lastWinningNumbers::renderError");
+this.$el.html(mainTemplate());
+this.carouselHolder=c("#drawGameJackpotsCarousel");
+var k="drawgames.ResultsNotin";
+if(n&&n.responseText){try{var l=c.parseJSON(n.responseText);
+if(l&&l.code){k=l.code
+}else{k="drawgames.ResultsNotin"
+}}catch(m){k="GENERAL_ERROR"
+}}this.carouselHolder.html(errorTemplate({reason:k}))
+},renderPanel:function(o){var m=this,l=[],n="";
+m.games=o;
+var k=gameTemplate({games:m.games,gameConfig:this.gameConfig,componentType:this.componentType,esttimezone:m.systemTimezone});
+this.$el.html(k);
+l=c(".lastwinningnumbers button");
+i.each(l,function(p){c(p).on("click",function(q){m.openGameDetailsModal(this,m,c(this).attr("data-modal-winningnumber-details"))
+})
+})
+},renderCarousel:function(){var k=this;
+console.info("lastWinningNumbers::render");
+k.fetchData().done(function(l){k.loadData(l)
+}).fail(function(l){k.renderError(l)
+})
+},fetchData:function(){var l=this;
+var k=c.Deferred();
+var m;
+var n=d.when(this.draws.fetch({data:{"previous-draws":2,"game-names":l.esaGameNames.toString()},success:function(q,o,p){m=p.xhr.getResponseHeader("X-System-GMT-Offset");
+if(m!==null){l.systemTimezone=parseFloat(m,10)/3600/1000
+}console.log("response ESTEtimezone"+m);
+console.log("response systemTimezone"+l.systemTimezone)
+},error:function(o){}})).then(function(o){if(typeof l.draws==undefined){l.draws=new Backbone.Collection(o)
+}l.outputDraws={};
+i.each(Object.keys(l.gameDrawCountArray),function(s,r){var q=portalGGA.utils.getGameConfigByPortalGameCode(s,l.gameConfig);
+var u=i.filter(l.draws.models,function(w){return w.get("gameName")==q.esaGameName
+});
+var t=u.sort(function(x,w){return Number(w.get("closeTime"))-Number(x.get("closeTime"))
+});
+var v={};
+v.OPEN=i.last(i.filter(t,function(w){return w.get("status")=="OPEN"
+}));
+var p=i.filter(t,function(w){return w.get("status")=="CLOSED"||w.get("status")=="PAYABLE"||w.get("status")=="RESULTS_AVAILABLE"
+});
+v.PAYABLE=i.drop(p.reverse(),p.length-l.gameDrawCountArray[s]);
+l.outputDraws[s]=v
+});
+k.resolve(l.outputDraws)
+}).fail(function(o){k.reject(o)
+});
+return k.promise()
+},carousel:{init:function(m){var l=this;
+console.info("lastWinningNumbers::carousel::init");
+var k=gameTemplate({games:l.games,gameConfig:l.gameConfig,componentType:l.componentType,esttimezone:l.systemTimezone});
+l.carouselHolder.html(k);
+c("#viewLatestResultsPanel").addClass("returned");
+loading("#drawGameJackpotsCarousel","hide")
+},show:function(){console.info("lastWinningNumbers::carousel::show");
+c(".btn-latest-results-panel").addClass("active");
+c("body").addClass("latest-results-panel-open")
+},shown:function(){var l=this,k=[],m="";
+console.info("lastWinningNumbers::carousel::shown");
+loading("#drawGameJackpotsCarousel");
+d.when(this.fetchData()).then(function(n){l.loadData(n)
+},function(n){l.renderError(n)
+}.bind(this)).then(function(){k=c(".latest-results-panel button");
+i.each(k,function(n){c(n).on("click",function(o){l.openGameDetailsModal(this,l,c(this).attr("data-modal-winningnumber-details"))
+})
+})
+})
+},hide:function(){console.info("lastWinningNumbers::carousel::hide");
+var k=this;
+c("#viewLatestResultsPanel").removeClass("returned");
+c("#drawGameJackpotsCarousel").slick("unslick");
+c(".btn-latest-results-panel").removeClass("active");
+c("body").removeClass("latest-results-panel-open");
+k.draws=k.options.draws||new a()
+}},loadData:function f(l){var k=this;
+this.games=l;
+this.carousel.init.call(this);
+c("#drawGameJackpotsCarousel").slick({centerPadding:0,slidesToShow:5,slidesToScroll:5,dots:true,arrows:true,autoplay:false,autoplaySpeed:3000,infinite:true,prevArrow:"<div class='carousel-prev'><span class='pd-icon pd-icon-arrow-left'></span></div>",nextArrow:"<div class='carousel-next'><span class='pd-icon pd-icon-arrow-right'></span></div>",responsive:[{breakpoint:1210,settings:{slidesToShow:4,slidesToScroll:4}},{breakpoint:992,settings:{slidesToShow:3,slidesToScroll:3}},{breakpoint:768,settings:{slidesToShow:2,slidesToScroll:2}},{breakpoint:550,settings:{slidesToShow:1,slidesToScroll:1}}]})
+},openGameDetailsModal:function e(m,l,k){var l=this;
+if(m.nodeName==="BUTTON"){l.searchResultsModal(m,l,k)
+}},selectedGameDetails:function j(o,l){var k=portalGGA.utils.getGameConfigByCSSName(l,this.gameConfig);
+var n=k.portalGameCode;
+var p=this.games[n];
+var m={};
+if(p.PAYABLE.length>0){return i.filter(p.PAYABLE,function(q){m=q.toJSON();
+return o==parseInt(m.id)
+})
+}else{return false
+}},getDrawSoldLocationsTHISISNOTINUSE:function h(l){var m=this,o="",n=1,k=0;
+if(l.length>0){i.each(l,function(p){var q=[];
+if(p.get("prizeTiers")&&p.get("prizeTiers")[0]&&p.get("prizeTiers")[0].soldLocations){q=p.get("prizeTiers")[0].soldLocations.filter(function(r){return(r.name!==""&&r.name!==undefined)
+})
+}k=q.length;
+i.each(q,function(r){if(r.name!=""){if(k===n){o+=r.name
+}else{if(k-1===n){o+=r.name+" and "
+}else{o+=r.name+", "
+}}}n++
+})
+})
+}return o
+},searchResultsModal:function g(A,q,w){var p,C,s,m,l,r,x,z,D,k;
+p=c(A).attr("data-drawid");
+c("body").append('<div id="viewDetails" data-drawid="'+p+'"><!-- modals placeholder --></div>');
+C=c("#viewDetails");
+q.selectedGameConfig=portalGGA.utils.getGameConfigByCSSName(w,q.gameConfig);
+q.selectedDraws=q.selectedGameDetails(p,w);
+z=(q.selectedDraws.length>0)?q.selectedDraws[0].get("name"):"";
+x=(q.selectedDraws.length>0)?portalGGA.utils.formattedLongDate(q.selectedDraws[0].get("closeTime"),true):"";
+l=(q.selectedDraws.length>0)?portalGGA.utils.formattedHoursMinutes(q.selectedDraws[0].get("closeTime"),true):"";
+q.soldLocations=portalGGA.utils.getDrawSoldLocations(q.selectedDraws);
+q.topTierJackpotWinners=portalGGA.utils.topTierJackpot(q.selectedDraws,q.selectedGameConfig.displayGameName);
+s=modalLastWinningNumbersTemplate({gameclass:w,multipliername:portalGGA.utils.camelize(q.selectedGameConfig.wagerPageName),config:q.selectedGameConfig,drawid:parseInt(p),drawDate:x,drawTime:l,drawTimeOfDay:z});
+C.html(s);
+m=C.find("#modalWinningNumbers-"+w);
+D=m.find(".view-slide-stage");
+k=m.find(".view-slide-content-center");
+m.one("hide.bs.modal",portalGGA.utils.hideModalPopup);
+m.modal("show");
+var n=m.find(".modal-backdrop");
+n.appendTo("#viewDetails");
+var o=q.selectedGameDetails(p,w);
+var y=o[0].toJSON();
+if(q.selectedGameConfig.cssName=="megamillions"){y=portalGGA.utils.setisMMMatrixChange(y);
+var B=portalGGA.utils.groupPrizeTiers(y);
+y.multiplierPrizes=B
+}var v={gameclass:w,multipliername:portalGGA.utils.camelize(q.selectedGameConfig.wagerPageName),config:q.selectedGameConfig,drawDate:x,drawTime:l,drawTimeOfDay:z,draw:y,soldLocations:q.soldLocations,toptierWinnersText:q.topTierJackpotWinners};
+if(q.selectedGameConfig.cssName=="megamillions"&&y.isMMMatrixChange==true){k.html(modalWinningNumbersDetailsMMMatrixTemplate(v))
+}else{k.html(modalLastWinningNumbersDetailsTemplate(v))
+}m.modal("handleUpdate");
+var t=0;
+var u=0;
+C.on("click",".view-slide-prev:not(.disabled)",function(F){loading(".view-slide-content-center","overlay");
+this.inQueue=false;
+if(!this.inQueue){this.inQueue=true;
+t=c(".view-slide-prev").attr("data-prev");
+u=c(".view-slide-next").attr("data-next");
+c(".view-slide-prev").addClass("disabled");
+c(".view-slide-content-right").remove();
+q.draws.url=interactive.variables.convenienceCloudApi+"/api/v2/draw-games/draws/"+q.selectedGameConfig.esaGameName+"/"+t;
+d.when(q.draws.fetch()).then(function G(L){r=[L];
+if((L&&L.status=="CLOSED"&&L.prizeTiers.length>0)||(L&&L.status=="PAYABLE"&&L.prizeTiers.length>0)||(L&&L.status=="RESULTS_AVAILABLE"&&(L.gameName=="mega"||L.gameName=="powerball"))){t=parseInt(t)-1;
+u=parseInt(u)-1;
+if(D.find(".view-slide-content-left").length){setTimeout(function(){loading(".view-slide-content-center","hide");
+q.inQueue=false;
+D.find(".view-slide-content-center").eq(0).addClass("view-slide-content-right").on("transitionend webkitTransitionEnd",function(){c(this).removeClass("view-slide-content-center")
+});
+D.find(".view-slide-content-left").eq(0).removeClass("view-slide-content-left").on("transitionend webkitTransitionEnd",function(){c(this).addClass("view-slide-content-center")
+});
+m.modal("handleUpdate");
+c(".view-slide-next").removeClass("disabled");
+(t<1)?c(".view-slide-prev").addClass("disabled"):c(".view-slide-prev").removeClass("disabled")
+},500)
+}else{loading(".view-slide-content-center","overlay");
+D.append('<div class="view-slide-content view-slide-content-left"></div>');
+var K=r[0];
+if(q.selectedGameConfig.cssName=="megamillions"){K=portalGGA.utils.setisMMMatrixChange(r[0]);
+var I=portalGGA.utils.groupPrizeTiers(K);
+K.multiplierPrizes=I
+}var J={gameclass:w,multipliername:portalGGA.utils.camelize(q.selectedGameConfig.wagerPageName),config:q.selectedGameConfig,drawDate:portalGGA.utils.formattedLongDate(L.closeTime,true),drawTime:portalGGA.utils.formattedHoursMinutes(L.closeTime,true),drawTimeOfDay:L.name,draw:K,soldLocations:portalGGA.utils.getDrawSoldLocations(r),toptierWinnersText:portalGGA.utils.topTierJackpot(r,q.selectedGameConfig.displayGameName)};
+if(q.selectedGameConfig.cssName=="megamillions"&&K.isMMMatrixChange==true){D.find(".view-slide-content-left").eq(0).html(modalWinningNumbersDetailsMMMatrixTemplate(J))
+}else{D.find(".view-slide-content-left").eq(0).html(modalLastWinningNumbersDetailsTemplate(J))
+}setTimeout(function(){loading(".view-slide-content-center","hide");
+q.inQueue=false;
+D.find(".view-slide-content-center").eq(0).addClass("view-slide-content-right").on("transitionend webkitTransitionEnd",function(){c(this).removeClass("view-slide-content-center")
+});
+D.find(".view-slide-content-left").eq(0).removeClass("view-slide-content-left").addClass("view-slide-content-center");
+m.modal("handleUpdate");
+c(".view-slide-next").removeClass("disabled");
+(t<1)?c(".view-slide-prev").addClass("disabled"):c(".view-slide-prev").removeClass("disabled")
+},500)
+}if(L.gameName=="5cc"){var H=new Date().getTime();
+c(".view-slide-content-left #matchDetails").attr("id","matchDetails"+H);
+c('.view-slide-content-left [href="#matchDetails" ]').attr("href","#matchDetails"+H);
+c(".view-slide-content-left #matchWinnings").attr("id","matchWinnings"+H);
+c('.view-slide-content-left [href="#matchWinnings" ]').attr("href","#matchWinnings"+H)
+}}else{loading(".view-slide-content-center","hide");
+c(".view-slide-prev").removeClass("disabled")
+}c(".view-slide-prev").attr("data-prev",t);
+c(".view-slide-next").attr("data-next",u)
+},function E(H){console.log("Error Draw ID: "+JSON.stringify(H))
+})
+}});
+C.on("click",".view-slide-next:not(.disabled)",function(F){loading(".view-slide-content-center","overlay");
+this.inRightQueue=false;
+if(!this.inRightQueue){this.inRightQueue=true;
+t=c(".view-slide-prev").attr("data-prev");
+u=c(".view-slide-next").attr("data-next");
+c(".view-slide-next").addClass("disabled");
+c(".view-slide-prev").addClass("disabled");
+c(".view-slide-content-left").remove();
+q.draws.url=interactive.variables.convenienceCloudApi+"/api/v2/draw-games/draws/"+q.selectedGameConfig.esaGameName+"/"+u;
+d.when(q.draws.fetch()).then(function G(I){r=[I];
+if((I&&I.status=="CLOSED"&&I.prizeTiers.length>0)||(I&&I.status=="PAYABLE"&&I.prizeTiers.length>0)||(I&&I.status=="RESULTS_AVAILABLE"&&(I.gameName=="mega"||I.gameName=="powerball"))){t=parseInt(t)+1;
+u=parseInt(u)+1;
+if(D.find(".view-slide-content-right").length){setTimeout(function(){loading(".view-slide-content-center","hide");
+q.inRightQueue=false;
+D.find(".view-slide-content-center").eq(0).addClass("view-slide-content-left").on("transitionend webkitTransitionEnd",function(){c(this).removeClass("view-slide-content-center")
+});
+D.find(".view-slide-content-right").eq(0).removeClass("view-slide-content-right").on("transitionend webkitTransitionEnd",function(){c(this).addClass("view-slide-content-center")
+});
+m.modal("handleUpdate");
+c(".view-slide-next").removeClass("disabled");
+c(".view-slide-prev").removeClass("disabled")
+},500)
+}else{loading(".view-slide-content-center","overlay");
+D.append('<div class="view-slide-content view-slide-content-right"></div>');
+D.find(".view-slide-content-right").eq(0).html(modalLastWinningNumbersDetailsTemplate({gameclass:w,multipliername:portalGGA.utils.camelize(q.selectedGameConfig.wagerPageName),config:q.selectedGameConfig,drawDate:portalGGA.utils.formattedLongDate(I.closeTime,true),drawTime:portalGGA.utils.formattedHoursMinutes(I.closeTime,true),drawTimeOfDay:I.name,draw:r[0],soldLocations:portalGGA.utils.getDrawSoldLocations(r),toptierWinnersText:portalGGA.utils.topTierJackpot(r,q.selectedGameConfig.displayGameName)}));
+setTimeout(function(){loading(".view-slide-content-center","hide");
+q.inRightQueue=false;
+D.find(".view-slide-content-center").eq(0).addClass("view-slide-content-left").on("transitionend webkitTransitionEnd",function(){c(this).removeClass("view-slide-content-center")
+});
+D.find(".view-slide-content-right").eq(0).removeClass("view-slide-content-right").addClass("view-slide-content-center");
+m.modal("handleUpdate");
+c(".view-slide-next").removeClass("disabled");
+c(".view-slide-prev").removeClass("disabled")
+},500)
+}if(I.gameName=="5cc"){var H=new Date().getTime();
+c(".view-slide-content-right #matchDetails").attr("id","matchDetails"+H);
+c('.view-slide-content-right [href="#matchDetails" ]').attr("href","#matchDetails"+H);
+c(".view-slide-content-right #matchWinnings").attr("id","matchWinnings"+H);
+c('.view-slide-content-right [href="#matchWinnings" ]').attr("href","#matchWinnings"+H)
+}}else{loading(".view-slide-content-center","hide");
+c(".view-slide-prev").removeClass("disabled")
+}c(".view-slide-prev").attr("data-prev",t);
+c(".view-slide-next").attr("data-next",u)
+},function E(H){console.log("Error Draw ID: "+JSON.stringify(H))
+})
+}});
+C.on("swiperight",".view-slide-stage",function(){if(!q.$(".view-slide-prev.disabled").length){q.$(".view-slide-prev:not(.disabled)").click()
+}c(this).off("swiperight")
+});
+C.on("swipeleft",".view-slide-stage",function(){if(!q.$(".view-slide-next.disabled").length){q.$(".view-slide-next:not(.disabled)").click()
+}c(this).off("swipeleft")
+})
+}})
+}(portalGGA.models.Draws,_,jQuery,Q));

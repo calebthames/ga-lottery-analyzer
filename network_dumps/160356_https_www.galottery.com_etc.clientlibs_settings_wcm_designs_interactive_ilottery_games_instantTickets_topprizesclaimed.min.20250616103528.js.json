@@ -1,0 +1,105 @@
+(function(f){var d=5;
+var e=1000*60*60*24*90;
+var a=+(new Date());
+var c=1000*60*60*24*365;
+portalGGA.models.Scratcherstiles=Backbone.Model.extend({url:interactive.variables.convenienceCloudApi+"/api/v1/instant-games/games",games:{},constructor:function b(g){Backbone.Model.apply(this,arguments)
+},gameFilters:{mainPageActiveGames:function(g){return this.activeGames(g).slice(0,d)
+},mainPageEndedGames:function(g){return this.endedGames(g).slice(0,d)
+},activeGames:function(g){return g.filter(function(h){return(h.launchDate<=a)&&(a<h.disableDate)
+}).sort(function(i,h){return i.launchDate-h.launchDate
+}).reverse()
+},endedGames:function(g){return g.filter(function(h){return h.disableDate<=a
+}).sort(function(i,h){return i.launchDate-h.launchDate
+}).reverse()
+},topPrizeGames:function(i){i=this.activeGames(i);
+var h;
+var g=[];
+i.forEach(function(j){h=j.prizeTiers.sort(function(l,k){return l.prizeAmount>k.prizeAmount
+})[j.prizeTiers.length-1];
+g.push({gameId:j.gameId,gameName:j.gameName,ticketPrice:portalGGA.utils.currencyFormatted(j.ticketPrice,true,true),prizeAmount:portalGGA.utils.currencyFormatted(h.prizeAmount,true,true),claimed:h.paidTickets,total:h.winningTickets})
+});
+return g.sort(function(k,j){if(k.gameName<j.gameName){return -1
+}if(k.gameName>j.gameName){return 1
+}return 0
+})
+}},getGames:function(){var i=f.Deferred();
+var h={};
+var g=arguments;
+this.fetchAllGames().then(function(j){_.each(g,function(k){if(!this.games[k]){this.games[k]=(typeof this.gameFilters[k]==="function")?this.gameFilters[k](j.games):j.games
+}h[k]=this.games[k]
+}.bind(this));
+i.resolve(h)
+}.bind(this)).fail(function(j){i.reject(j)
+}.bind(this));
+return i
+},getNewAndEndedGames:function(){return this.getGames("mainPageActiveGames","mainPageEndedGames")
+},getActiveGames:function(){return this.getGames("activeGames")
+},getEndedGames:function(){return this.getGames("endedGames")
+},getTopPrizeGames:function(){return this.getGames("topPrizeGames")
+},getSingleGame:function(k,i){var j=f.Deferred();
+var g={};
+var h;
+switch(i){case"ACTIVE":h="activeGames";
+break;
+case"ENDED":h="endedGames";
+break
+}this.fetchAllGames().then(function(l){g=l.games.filter(function(m){return parseInt(m.gameId,10)===parseInt(k,10)
+});
+if(h){g=this.gameFilters[h](g)
+}j.resolve(g[0])
+}.bind(this));
+return j
+},fetchAllGames:function(){var g=f.Deferred();
+if(this.allGames){g.resolve(this.allGames)
+}else{this.fetch({data:{size:1000}}).then(function(h){this.allGames=this.tmp_updateMissingData(h);
+g.resolve(this.allGames)
+}.bind(this)).fail(function(h){g.reject(h)
+}.bind(this))
+}return g
+},tmp_updateMissingData:function(g){g.games.forEach(function(h){var i=h.disableDate-(1000*60*60*24);
+if((i-e<=a)&&!(i<=a)){h.endingSoon=true;
+h.endingDate=portalGGA.utils.formattedLongDate(i,true)
+}});
+return g
+}})
+}(jQuery));
+(function(b){portalGGA.views.Topprizestable=Backbone.View.extend({games:null,events:{"click .pd-icon-print-btn":"printReport","click .pd-icon-download-btn":"downloadReport"},constructor:function a(c){console.info("Topprizestable::init");
+Backbone.View.apply(this,arguments);
+this.topPrizListArray=b.parseJSON(c.topPrizListArray);
+this.sortedPrizListArray=_.sortBy(this.topPrizListArray,"gameName");
+this.renderTable()
+},printReport:function(){var c=window.open("/content/dam/portal/pdfs/games/scratchers/top-prizes-claimed.pdf","Top Prizes Claimed");
+c.focus();
+c.print()
+},downloadReport:function(){window.open("/content/dam/portal/pdfs/games/scratchers/top-prizes-claimed.pdf","Top Prizes Claimed")
+},renderTable:function(){console.log("hello");
+this.$el.find("#tabledata").html(tabletemplate({topprizelist:this.sortedPrizListArray}))
+},render:function(){console.info("Topprizestable::render");
+this.model.getTopPrizeGames().then(function(c){this.games=c.topPrizeGames;
+this.$el.html(topprizestableTemplate({games:this.games,reportGenerationDate:new Date()}));
+b("#top-prizes-print-report").on("click",this.showPDFReport.bind(this));
+b("#top-prizes-download-report").on("click",this.downloadPDFReport.bind(this))
+}.bind(this))
+},showPDFReport:function(){if(window.navigator.userAgent.indexOf("MSIE")>0||!!navigator.userAgent.match(/Trident.*rv[ :]*11\./)){this.downloadPDFReport()
+}else{pdfMake.createPdf(this.generatePDFReport()).open()
+}},downloadPDFReport:function(){pdfMake.createPdf(this.generatePDFReport()).download("GA_Top_Prizes.PDF")
+},generatePDFReport:function(){b("#top-prizes-print-report").attr("disabled","disabled");
+b("#top-prizes-download-report").attr("disabled","disabled");
+setTimeout(function(){b("#top-prizes-print-report").removeAttr("disabled");
+b("#top-prizes-download-report").removeAttr("disabled")
+},10*1000);
+var e={pageSize:"A4",footer:function(h,g){return{text:"Page "+h.toString()+" of "+g,style:"footer"}
+},content:[{text:"Top Prizes Claimed "+portalGGA.utils.formattedLongDate((new Date()).valueOf(),true),style:"header"},{table:{widths:["15%","40%","15%","15%","10%","10%"],headerRows:1,body:[[{text:"Game Number",style:"tableHeader"},{text:"Game Name",style:"tableHeader"},{text:"Ticket Price",style:"tableHeader"},{text:"Top Prize",style:"tableHeader"},{text:"Claimed",style:"tableHeader"},{text:"Total",style:"tableHeader"}]]}}],styles:{header:{alignment:"center",bold:true,fontSize:14,marginBottom:14},tableCell:{fontSize:10},evenTableCell:{fillColor:"#EEEEEE"},centerAlign:{alignment:"center"},footer:{alignment:"right",margin:[0,0,35,0]},tableHeader:{bold:true,fontSize:10,color:"black",fillColor:"#BBBBBB",alignment:"center"}}};
+var c=[];
+var d;
+var f;
+this.model.getTopPrizeGames().then(function(g){g.topPrizeGames.forEach(function(h,i){d=[{text:h.gameId,style:["tableCell","centerAlign"]},{text:h.gameName,style:["tableCell"]},{text:"$"+h.ticketPrice,style:["tableCell","centerAlign"]},{text:"$"+h.prizeAmount,style:["tableCell","centerAlign"]},{text:h.claimed.toString(),style:["tableCell","centerAlign"]},{text:h.total.toString(),style:["tableCell","centerAlign"]}];
+if(i%2===0){d.forEach(function(j){j.style.push("evenTableCell")
+})
+}c.push(d)
+});
+e.content[1].table.body=e.content[1].table.body.concat(c)
+});
+return e
+}})
+}(jQuery));

@@ -1,0 +1,136 @@
+=== GA LOTTERY COMPREHENSIVE ANALYSIS REPORT ===
+Generated: 2025-09-07 21:06:13
+
+=== SUMMARY STATISTICS ===
+Total Games Analyzed: 260
+Games with Remaining Prizes: 260
+Average EV (Remaining): $1950.32
+Average EV (Total): $1997.70
+Average Return % (Remaining): 25242.0%
+Highest EV (Remaining): $15606.19
+Highest Return % (Remaining): 78030.9%
+
+=== TOP 10 GAMES BY EV (REMAINING PRIZES) ===
+ 1. Holiday 100X the Money ($20.00)
+    EV: $15606.19 | Return: 78030.9% | Remaining: 25,238 tickets
+
+ 2. 500X THE MONEY ($50.00)
+    EV: $14066.21 | Return: 28132.4% | Remaining: 2,499,188 tickets
+
+ 3. JUMBO BUCKS EXTRAVAGANZA ($50.00)
+    EV: $14054.52 | Return: 28109.0% | Remaining: 3,479,547 tickets
+
+ 4. 100X THE CASH ($20.00)
+    EV: $10343.55 | Return: 51717.7% | Remaining: 28,980 tickets
+
+ 5. ULTIMATE $5 MILLION ($50.00)
+    EV: $9801.73 | Return: 19603.5% | Remaining: 857,945 tickets
+
+ 6. $100, $200, $300 and $1,000 C ($20.00)
+    EV: $7169.55 | Return: 35847.7% | Remaining: 348,154 tickets
+
+ 7. TITANIUM 7s ($30.00)
+    EV: $7127.47 | Return: 23758.2% | Remaining: 30,670 tickets
+
+ 8. $20 BIG GEORGIA RAFFLE ($20.00)
+    EV: $6801.80 | Return: 34009.0% | Remaining: 156,477 tickets
+
+ 9. $100, $200 & $300 CASH OUT ($20.00)
+    EV: $6553.88 | Return: 32769.4% | Remaining: 10,746 tickets
+
+10. MAX THE MONEY ($30.00)
+    EV: $6553.73 | Return: 21845.8% | Remaining: 908,085 tickets
+
+=== TOP 10 GAMES BY RETURN PERCENTAGE (REMAINING) ===
+ 1. Holiday 100X the Money ($20.00)
+    Return: 78030.9% | EV: $15606.19 | Remaining: 25,238 tickets
+
+ 2. 100X THE CASH ($20.00)
+    Return: 51717.7% | EV: $10343.55 | Remaining: 28,980 tickets
+
+ 3. FIERY 5s ($5.00)
+    Return: 38583.6% | EV: $1929.18 | Remaining: 62,856 tickets
+
+ 4. Win Either $50 or $100 ($10.00)
+    Return: 38508.8% | EV: $3850.88 | Remaining: 1,493,587 tickets
+
+ 5. EMERALD 8s ($5.00)
+    Return: 37351.2% | EV: $1867.56 | Remaining: 117,137 tickets
+
+ 6. QUICK $100's ($10.00)
+    Return: 36231.2% | EV: $3623.12 | Remaining: 14,129 tickets
+
+ 7. $100, $200, $300 and $1,000 C ($20.00)
+    Return: 35847.7% | EV: $7169.55 | Remaining: 348,154 tickets
+
+ 8. QUICK $50's ($5.00)
+    Return: 35654.6% | EV: $1782.73 | Remaining: 10,342 tickets
+
+ 9. ATLANTA FALCONS ($5.00)
+    Return: 35285.9% | EV: $1764.30 | Remaining: 83,737 tickets
+
+10. BONUS BUCK$ ($10.00)
+    Return: 34238.5% | EV: $3423.85 | Remaining: 54,838 tickets
+
+=== TOP 10 GAMES BY OVERALL ODDS ===
+ 1. 10X THE MONEY BONUS DOUBLER ($2.00)
+    Odds: 1.0000 (1 in 1.00) | Total Tickets: 935,712
+
+ 2. MYSTERY BINGO Multiplier ($3.00)
+    Odds: 1.0000 (1 in 1.00) | Total Tickets: 1,128,526
+
+ 3. 20X THE MONEY BONUS DOUBLER ($5.00)
+    Odds: 1.0000 (1 in 1.00) | Total Tickets: 1,350,121
+
+ 4. WIN+ WIN+ WIN+ ($10.00)
+    Odds: 1.0000 (1 in 1.00) | Total Tickets: 1,450,263
+
+ 5. FA$T MONEY ($2.00)
+    Odds: 1.0000 (1 in 1.00) | Total Tickets: 1,393,004
+
+ 6. 200X THE MONEY ($25.00)
+    Odds: 0.9355 (1 in 1.07) | Total Tickets: 2,092,749
+
+ 7. $1,000,000 TRIPLE MATCH ($10.00)
+    Odds: 0.8479 (1 in 1.18) | Total Tickets: 1,698,030
+
+ 8. MILLIONAIRE MAKER ($30.00)
+    Odds: 0.8364 (1 in 1.20) | Total Tickets: 4,318,769
+
+ 9. JUMBO BUCKS EXTRAVAGANZA ($50.00)
+    Odds: 0.8313 (1 in 1.20) | Total Tickets: 5,251,499
+
+10. LUCKY 7 TRIPLER ($20.00)
+    Odds: 0.8251 (1 in 1.21) | Total Tickets: 1,429,037
+
+=== TOP 10 GAMES BY REMAINING PRIZE VALUE ===
+ 1. JUMBO BUCKS EXTRAVAGANZA ($50.00)
+    Remaining Value: $48,903,360,000.00 | Remaining Tickets: 3,479,547
+
+ 2. 500X THE MONEY ($50.00)
+    Remaining Value: $35,154,105,000.00 | Remaining Tickets: 2,499,188
+
+ 3. 2nd Edition Billionaire Club ($30.00)
+    Remaining Value: $31,981,248,000.00 | Remaining Tickets: 5,378,541
+
+ 4. MILLIONAIRE MAKER ($30.00)
+    Remaining Value: $16,881,151,000.00 | Remaining Tickets: 2,905,367
+
+ 5. 100X THE MONEY ($20.00)
+    Remaining Value: $11,145,996,000.00 | Remaining Tickets: 2,311,217
+
+ 6. $3,000 FESTIVE FRENZY ($30.00)
+    Remaining Value: $9,651,703,000.00 | Remaining Tickets: 1,577,724
+
+ 7. 200X THE MONEY ($25.00)
+    Remaining Value: $8,542,180,000.00 | Remaining Tickets: 1,822,645
+
+ 8. ULTIMATE $5 MILLION ($50.00)
+    Remaining Value: $8,409,345,500.00 | Remaining Tickets: 857,945
+
+ 9. 50X THE MONEY ($10.00)
+    Remaining Value: $6,625,575,000.00 | Remaining Tickets: 2,936,851
+
+10. MAX THE MONEY ($30.00)
+    Remaining Value: $5,951,344,000.00 | Remaining Tickets: 908,085
+
